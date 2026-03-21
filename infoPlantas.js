@@ -5,7 +5,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Appease-mint",
     "mundo": "Player's House",
-    "dano": 20
+    "dano": 20,
+    "imagem": "Plants/peashooter/Peashooter_Newer_Seed_Packet.webp"
   },
   "Sunflower": {
     "precoEmSol": 50,
@@ -13,7 +14,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Enlighten-mint",
     "mundo": "Player's House",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/sunflower/Sunflower_Newer_Seed_Packet.webp"
   },
   "Wall-nut": {
     "precoEmSol": 50,
@@ -21,7 +23,8 @@ export const plants = {
     "recharge": 20,
     "familiaMenta": "Reinforce-mint",
     "mundo": "Tutorial",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/wall-nut/Wall-nut_Newer_Seed_Packet.webp"
   },
   "Potato Mine": {
     "precoEmSol": 25,
@@ -29,7 +32,8 @@ export const plants = {
     "recharge": 20,
     "familiaMenta": "Bombard-mint",
     "mundo": "Player's House",
-    "dano": 1800
+    "dano": 1800,
+    "imagem": "Plants/potato_mine/Potato_Mine_Newer_Seed_Packet.webp"
   },
   "Cabbage-pult": {
     "precoEmSol": 100,
@@ -37,7 +41,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Arma-mint",
     "mundo": "Player's House",
-    "dano": 40
+    "dano": 40,
+    "imagem": null
   },
   
   "Bloomerang": {
@@ -46,7 +51,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Spear-mint",
     "mundo": "Ancient Egypt",
-    "dano": 20
+    "dano": 20,
+    "imagem": "Plants/bloomerang/Bloomerang_Newer_Seed_Packet.webp"
   },
   "Iceberg Lettuce": {
     "precoEmSol": 0,
@@ -54,7 +60,8 @@ export const plants = {
     "recharge": 20,
     "familiaMenta": "Winter-mint",
     "mundo": "Ancient Egypt",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/iceberg_lettuce/Iceberg_Lettuce_Newer_Seed_Packet.webp"
   },
   "Grave Buster": {
     "precoEmSol": 0,
@@ -62,7 +69,8 @@ export const plants = {
     "recharge": 10,
     "familiaMenta": "Contain-mint",
     "mundo": "Ancient Egypt",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/grave_buster/Grave_Buster_Newer_Seed_Packet.webp"
   },
   "Bonk Choy": {
     "precoEmSol": 150,
@@ -70,7 +78,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Enforce-mint",
     "mundo": "Ancient Egypt",
-    "dano": 15
+    "dano": 15,
+    "imagem": "Plants/bonk_choy/Bonk_Choy_Newer_Seed_Packet.webp"
   },
   "Repeater": {
     "precoEmSol": 200,
@@ -78,7 +87,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Appease-mint",
     "mundo": "Ancient Egypt",
-    "dano": 20
+    "dano": 20,
+    "imagem": "Plants/repeater/Repeater_Newer_Seed_Packet.webp"
   },
   "Twin Sunflower": {
     "precoEmSol": 125,
@@ -86,7 +96,8 @@ export const plants = {
     "recharge": 10,
     "familiaMenta": "Enlighten-mint",
     "mundo": "Ancient Egypt",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/twin_sunflower/Twin_Sunflower_Newer_Seed_Packet.webp"
   },
 
   "Kernel-pult": {
@@ -95,7 +106,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Arma-mint",
     "mundo": "Pirate Seas",
-    "dano": 30
+    "dano": 30,
+    "imagem": "Plants/kernel-pult/Kernel-pult_Newer_Seed_Packet.webp"
   },
   "Snapdragon": {
     "precoEmSol": 150,
@@ -103,7 +115,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Pepper-mint",
     "mundo": "Pirate Seas",
-    "dano": 30
+    "dano": 30,
+    "imagem": "Plants/snapdragon/Snapdragon_Newer_Seed_Packet.webp"
   },
   "Spikeweed": {
     "precoEmSol": 100,
@@ -111,7 +124,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Spear-mint",
     "mundo": "Pirate Seas",
-    "dano": 10
+    "dano": 10,
+    "imagem": "Plants/spikeweed/Spikeweed_Newer_Seed_Packet.webp"
   },
   "Spring Bean": {
     "precoEmSol": 50,
@@ -119,7 +133,8 @@ export const plants = {
     "recharge": 20,
     "familiaMenta": "Contain-mint",
     "mundo": "Pirate Seas",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/spring_bean/Spring_Bean_Newer_Seed_Packet.webp"
   },
   "Threepeater": {
     "precoEmSol": 300,
@@ -127,7 +142,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Appease-mint",
     "mundo": "Pirate Seas",
-    "dano": 20
+    "dano": 20,
+    "imagem": "Plants/threepeater/Threepeater_Newer_Seed_Packet.webp"
   },
   "Cherry Bomb": {
     "precoEmSol": 150,
@@ -135,7 +151,8 @@ export const plants = {
     "recharge": 35,
     "familiaMenta": "Bombard-mint",
     "mundo": "Pirate Seas",
-    "dano": 1800
+    "dano": 1800,
+    "imagem": "Plants/cherry_bomb/Cherry_Bomb_Newer_Seed_Packet.webp"
   },
   "Coconut Cannon": {
     "precoEmSol": 400,
@@ -143,7 +160,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Arma-mint",
     "mundo": "Pirate Seas",
-    "dano": 900
+    "dano": 900,
+    "imagem": "Plants/coconut_cannon/Coconut_Cannon_Newer_Seed_Packet.webp"
   },
   "Spikerock": {
     "precoEmSol": 250,
@@ -151,7 +169,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Spear-mint",
     "mundo": "Pirate Seas",
-    "dano": 20
+    "dano": 20,
+    "imagem": "Plants/spikerock/Spikerock_Newer_Seed_Packet.webp"
   },
 
 
@@ -161,7 +180,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Appease-mint",
     "mundo": "Wild West",
-    "dano": 20
+    "dano": 20,
+    "imagem": "Plants/split_pea/Split_Pea_Newer_Seed_Packet.webp"
   },
   "Chili Bean": {
     "precoEmSol": 50,
@@ -169,7 +189,8 @@ export const plants = {
     "recharge": 20,
     "familiaMenta": "Ail-mint",
     "mundo": "Wild West",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/chili_bean/Chili_Bean_Newer_Seed_Packet.webp"
   },
   "Pea Pod": {
     "precoEmSol": 125,
@@ -177,7 +198,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Appease-mint",
     "mundo": "Wild West",
-    "dano": 20
+    "dano": 20,
+    "imagem": "Plants/pea_pod/Pea_Pod_Newer_Seed_Packet.webp"
   },
   "Lightning Reed": {
     "precoEmSol": 125,
@@ -185,7 +207,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Fila-mint",
     "mundo": "Wild West",
-    "dano": 10
+    "dano": 10,
+    "imagem": "Plants/lightning_reed/Lightning_Reed_Newer_Seed_Packet.webp"
   },
   "Melon-pult": {
     "precoEmSol": 325,
@@ -193,7 +216,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Arma-mint",
     "mundo": "Wild West",
-    "dano": 80
+    "dano": 80,
+    "imagem": "Plants/melon-pult/Melon-pult_Newer_Seed_Packet.webp"
   },
   "Tall-nut": {
     "precoEmSol": 125,
@@ -201,7 +225,8 @@ export const plants = {
     "recharge": 20,
     "familiaMenta": "Reinforce-mint",
     "mundo": "Wild West",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/tall-nut/Tall-nut_Newer_Seed_Packet.webp"
   },
   "Winter Melon": {
     "precoEmSol": 500,
@@ -209,7 +234,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Winter-mint",
     "mundo": "Wild West",
-    "dano": 80
+    "dano": 80,
+    "imagem": "Plants/winter_melon/Winter_Melon_Newer_Seed_Packet.webp"
   },
 
 
@@ -219,7 +245,8 @@ export const plants = {
     "recharge": 10,
     "familiaMenta": "Pepper-mint",
     "mundo": "Frostbite Caves",
-    "dano": 0
+    "dano": 0,
+    "imagem": "Plants/hot_potato/Hot_Potato_Newer_Seed_Packet.webp"
   },
   "Pepper-pult": {
     "precoEmSol": 200,
@@ -227,7 +254,8 @@ export const plants = {
     "recharge": 20,
     "familiaMenta": "Pepper-mint",
     "mundo": "Frostbite Caves",
-    "dano": 50
+    "dano": 50,
+    "imagem": "Plants/pepper-pult/Pepper-pult_Newer_Seed_Packet.webp"
   },
   "Chard Guard": {
     "precoEmSol": 75,
@@ -235,7 +263,8 @@ export const plants = {
     "recharge": 15,
     "familiaMenta": "Reinforce-mint",
     "mundo": "Frostbite Caves",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/chard_guard/Chard_Guard_Newer_Seed_Packet.webp"
   },
   "Stunion": {
     "precoEmSol": 25,
@@ -243,7 +272,8 @@ export const plants = {
     "recharge": 20,
     "familiaMenta": "Contain-mint",
     "mundo": "Frostbite Caves",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/stunion/Stunion_Newer_Seed_Packet.webp"
   },
   "Rotobaga": {
     "precoEmSol": 150,
@@ -251,7 +281,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Appease-mint",
     "mundo": "Frostbite Caves",
-    "dano": 10
+    "dano": 10,
+    "imagem": "Plants/rotobaga/Rotobaga_Newer_Seed_Packet.webp"
   },
 
 
@@ -261,7 +292,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Appease-mint",
     "mundo": "Lost City",
-    "dano": 20
+    "dano": 20,
+    "imagem": "Plants/red_stinger/Red_Stinger_Newer_Seed_Packet.webp"
   },
   "A.K.E.E.": {
     "precoEmSol": 175,
@@ -269,7 +301,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Arma-mint",
     "mundo": "Lost City",
-    "dano": 60
+    "dano": 60,
+    "imagem": "Plants/a.k.e.e/A.K.E.E._Newer_Seed_Packet.webp"
   },
   "Endurian": {
     "precoEmSol": 100,
@@ -277,7 +310,8 @@ export const plants = {
     "recharge": 15,
     "familiaMenta": "Reinforce-mint",
     "mundo": "Lost City",
-    "dano": 20
+    "dano": 20,
+    "imagem": "Plants/endurian/Endurian_Newer_Seed_Packet.webp"
   },
   "Stallia": {
     "precoEmSol": 0,
@@ -285,7 +319,8 @@ export const plants = {
     "recharge": 20,
     "familiaMenta": "Contain-mint",
     "mundo": "Lost City",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/stallia/Stallia_Newer_Seed_Packet.webp"
   },
   "Gold Leaf": {
     "precoEmSol": 80,
@@ -293,7 +328,8 @@ export const plants = {
     "recharge": 50,
     "familiaMenta": "Enlighten-mint",
     "mundo": "Lost City",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/gold_leaf/Gold_Leaf_Newer_Seed_Packet.webp"
   },
 
 
@@ -303,7 +339,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Spear-mint",
     "mundo": "Far Future",
-    "dano": 40
+    "dano": 40,
+    "imagem": "Plants/laser_bean/Laser_Bean_Newer_Seed_Packet.webp"
   },
   "Blover": {
     "precoEmSol": 50,
@@ -311,7 +348,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Contain-mint",
     "mundo": "Far Future",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/blover/Blover_Newer_Seed_Packet.webp"
   },
   "Citron": {
     "precoEmSol": 350,
@@ -319,7 +357,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Fila-mint",
     "mundo": "Far Future",
-    "dano": 800
+    "dano": 800,
+    "imagem": "Plants/citron/Citron_Newer_Seed_Packet.webp"
   },
   "E.M.Peach": {
     "precoEmSol": 25,
@@ -327,7 +366,8 @@ export const plants = {
     "recharge": 25,
     "familiaMenta": "Fila-mint",
     "mundo": "Far Future",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/e.m.peach/E.M.Peach_Newer_Seed_Packet.webp"
   },
   "Infi-nut": {
     "precoEmSol": 75,
@@ -335,7 +375,8 @@ export const plants = {
     "recharge": 15,
     "familiaMenta": "Reinforce-mint",
     "mundo": "Far Future",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/infi-nut/Infi-nut_Newer_Seed_Packet.webp"
   },
   "Magnifying Grass": {
     "precoEmSol": 50,
@@ -343,7 +384,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Fila-mint",
     "mundo": "Far Future",
-    "dano": 550
+    "dano": 550,
+    "imagem": "Plants/magnifying_grass/Magnifying_Grass_Newer_Seed_Packet.webp"
   },
   "Tile Turnip": {
     "precoEmSol": 0,
@@ -351,7 +393,8 @@ export const plants = {
     "recharge": 10,
     "familiaMenta": null,
     "mundo": "Far Future",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/tile_turnip/Tile_Turnip_Newer_Seed_Packet.webp"
   },
 
 
@@ -361,7 +404,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Enlighten-mint",
     "mundo": "Dark Ages",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/sun-shroom/Sun-shroom_Newer_Seed_Packet.webp"
   },
   "Puff-shroom": {
     "precoEmSol": 0,
@@ -369,7 +413,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Ail-mint",
     "mundo": "Dark Ages",
-    "dano": 20
+    "dano": 20,
+    "imagem": "Plants/puff-shroom/Puff-shroom_Newer_Seed_Packet.webp"
   },
   "Fume-shroom": {
     "precoEmSol": 125,
@@ -377,7 +422,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Ail-mint",
     "mundo": "Dark Ages",
-    "dano": 40
+    "dano": 40,
+    "imagem": "Plants/fume-shroom/Fume-shroom_Newer_Seed_Packet.webp"
   },
   "Sun Bean": {
     "precoEmSol": 50,
@@ -385,7 +431,8 @@ export const plants = {
     "recharge": 20,
     "familiaMenta": "Enlighten-mint",
     "mundo": "Dark Ages",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/sun_bean/Sun_Bean_Newer_Seed_Packet.webp"
   },
   "Magnet-shroom": {
     "precoEmSol": 100,
@@ -393,7 +440,8 @@ export const plants = {
     "recharge": 15,
     "familiaMenta": "Contain-mint",
     "mundo": "Dark Ages",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/magnet-shroom/Magnet-shroom_Newer_Seed_Packet.webp"
   },
 
   "Phat Beet": {
@@ -402,7 +450,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Fila-mint",
     "mundo": "Neon Mixtape Tour",
-    "dano": 15
+    "dano": 15,
+    "imagem": "Plants/phat_beet/Phat_Beet_Newer_Seed_Packet.webp"
   },
   "Celery Stalker": {
     "precoEmSol": 50,
@@ -410,7 +459,8 @@ export const plants = {
     "recharge": 15,
     "familiaMenta": "Enforce-mint",
     "mundo": "Neon Mixtape Tour",
-    "dano": 100
+    "dano": 100,
+    "imagem": "Plants/celery_stalker/Celery_Stalker_Newer_Seed_Packet.webp"
   },
   "Thyme Warp": {
     "precoEmSol": 100,
@@ -418,7 +468,8 @@ export const plants = {
     "recharge": 90,
     "familiaMenta": "Contain-mint",
     "mundo": "Neon Mixtape Tour",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/thyme_warp/Thyme_Warp_Newer_Seed_Packet.webp"
   },
   "Garlic": {
     "precoEmSol": 50,
@@ -426,7 +477,8 @@ export const plants = {
     "recharge": 20,
     "familiaMenta": "Contain-mint",
     "mundo": "Neon Mixtape Tour",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/garlic/Garlic_Newer_Seed_Packet.webp"
   },
   "Spore-shroom": {
     "precoEmSol": 150,
@@ -434,7 +486,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Ail-mint",
     "mundo": "Neon Mixtape Tour",
-    "dano": 50
+    "dano": 50,
+    "imagem": "Plants/spore-shroom/Spore-shroom_Newer_Seed_Packet.webp"
   },
   "Intensive Carrot": {
     "precoEmSol": 100,
@@ -442,7 +495,8 @@ export const plants = {
     "recharge": 20,
     "familiaMenta": "Enchant-mint",
     "mundo": "Neon Mixtape Tour",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/intensive_carrot/Intensive_Carrot_Newer_Seed_Packet.webp"
   },
 
   "Primal Peashooter": {
@@ -451,7 +505,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Appease-mint",
     "mundo": "Jurassic Marsh",
-    "dano": 50
+    "dano": 50,
+    "imagem": "Plants/primal_peashooter/Primal_Peashooter_Newer_Seed_Packet.webp"
   },
   "Primal Wall-nut": {
     "precoEmSol": 75,
@@ -459,7 +514,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Reinforce-mint",
     "mundo": "Jurassic Marsh",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/primal_wall-nut/Primal_Wall-nut_Newer_Seed_Packet.webp"
   },
   "Perfume-shroom": {
     "precoEmSol": 150,
@@ -467,7 +523,8 @@ export const plants = {
     "recharge": 30,
     "familiaMenta": "Ail-mint",
     "mundo": "Jurassic Marsh",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/perfume-shroom/Perfume-shroom_Newer_Seed_Packet.webp"
   },
   "Primal Sunflower": {
     "precoEmSol": 75,
@@ -475,7 +532,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Enlighten-mint",
     "mundo": "Jurassic Marsh",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/primal_sunflower/Primal_Sunflower_Newer_Seed_Packet.webp"
   },
   "Primal Potato Mine": {
     "precoEmSol": 50,
@@ -483,7 +541,8 @@ export const plants = {
     "recharge": 25,
     "familiaMenta": "Bombard-mint",
     "mundo": "Jurassic Marsh",
-    "dano": 2400
+    "dano": 2400,
+    "imagem": "Plants/primal_potato_mine/Primal_Potato_Mine_Newer_Seed_Packet.webp"
   },
 
   "Lily Pad": {
@@ -492,7 +551,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Contain-mint",
     "mundo": "Big Wave Beach",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/lily_pad/Lily_Pad_Newer_Seed_Packet.webp"
   },
   "Tangle Kelp": {
     "precoEmSol": 25,
@@ -500,7 +560,8 @@ export const plants = {
     "recharge": 20,
     "familiaMenta": "Enforce-mint",
     "mundo": "Big Wave Beach",
-    "dano": 400
+    "dano": 400,
+    "imagem": "Plants/tangle_kelp/Tangle_Kelp_Newer_Seed_Packet.webp"
   },
   "Bowling Bulb": {
     "precoEmSol": 200,
@@ -508,7 +569,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Appease-mint",
     "mundo": "Big Wave Beach",
-    "dano": 40
+    "dano": 40,
+    "imagem": "Plants/bowling_bulb/Bowling_Bulb_Newer_Seed_Packet.webp"
   },
   "Guacodile": {
     "precoEmSol": 125,
@@ -516,7 +578,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Enforce-mint",
     "mundo": "Big Wave Beach",
-    "dano": 20
+    "dano": 20,
+    "imagem": "Plants/guacodile/Guacodile_Newer_Seed_Packet.webp"
   },
   "Banana Launcher": {
     "precoEmSol": 500,
@@ -524,7 +587,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Arma-mint",
     "mundo": "Big Wave Beach",
-    "dano": 1200
+    "dano": 1200,
+    "imagem": "Plants/banana_launcher/Banana_Launcher_Newer_Seed_Packet.webp"
   },
   
   "Moonflower": {
@@ -533,7 +597,8 @@ export const plants = {
     "recharge": 10,
     "familiaMenta": "Conceal-mint",
     "mundo": "Modern Day",
-    "dano": null
+    "dano": null,
+    "imagem": "Plants/moonflower/Moonflower_Newer_Seed_Packet.webp"
   },
   "Nightshade": {
     "precoEmSol": 75,
@@ -541,7 +606,8 @@ export const plants = {
     "recharge": 5,
     "familiaMenta": "Conceal-mint",
     "mundo": "Modern Day",
-    "dano": 100
+    "dano": 100,
+    "imagem": "Plants/nightshade/Nightshade_Newer_Seed_Packet.webp"
   },
   "Shadow-shroom": {
     "precoEmSol": 50,
@@ -549,7 +615,8 @@ export const plants = {
     "recharge": 10,
     "familiaMenta": "Conceal-mint",
     "mundo": "Modern Day",
-    "dano": 30
+    "dano": 30,
+    "imagem": "Plants/shadow-shroom/Shadow-shroom_Newer_Seed_Packet.webp"
   },
   "Dusk Lobber": {
     "precoEmSol": 150,
@@ -557,7 +624,8 @@ export const plants = {
     "recharge": 10,
     "familiaMenta": "Conceal-mint",
     "mundo": "Modern Day",
-    "dano": 30
+    "dano": 30,
+    "imagem": "Plants/dusk_lobber/Dusk_Lobber_Newer_Seed_Packet.webp"
   },
   "Grimrose": {
     "precoEmSol": 75,
@@ -565,7 +633,8 @@ export const plants = {
     "recharge": 20,
     "familiaMenta": "Conceal-mint",
     "mundo": "Modern Day",
-    "dano": 600
+    "dano": 600,
+    "imagem": "Plants/grimrose/Grimrose_Newer_Seed_Packet.webp"
   }
 
   

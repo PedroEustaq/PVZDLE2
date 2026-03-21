@@ -2,7 +2,7 @@ import { plants } from "./infoPlantas.js";
 
 const plantInput = document.getElementById("plantInput");
 const suggestions = document.getElementById("suggestions");
-
+const guessRows = document.getElementById("guessRows");
 
 
 console.log(plants)
@@ -21,12 +21,7 @@ const plants = [
 function renderizarSugestoes(list) {
     suggestions.innerHTML = list.map((plant) => `
         <button type="button" class="packet-suggestion" data-name="${plant.nome}">
-            <span class="packet-figure packet-figure--small is-fallback">
-            </span>
-
-            <span>
-                <span class="packet-suggestion-name">${plant.nome}</span>
-            </span>
+                <img src="${plant.dados.imagem}" alt="">
         </button>
     `).join("");
 
@@ -72,10 +67,18 @@ suggestions.addEventListener("click", (event) => {
         return;
     }
 
-    plantInput.value = button.dataset.name;
+    const nomeDaPlanta = button.dataset.name;
+
+    plantInput.value = nomeDaPlanta;
     closeSuggestions();
+    registrarTentativa(nomeDaPlanta);
 });
 
+
+
+
+
+//Clicar fora some as sugestões
 document.addEventListener("click", (event) => {
     const clickedInsideInput = event.target.closest(".input-stack");
 
@@ -83,3 +86,25 @@ document.addEventListener("click", (event) => {
         closeSuggestions();
     }
 });
+
+
+
+function registrarTentativa(nomeDaPlanta) {
+    const dadosDaPlanta = plants[nomeDaPlanta];
+
+    const novaLinha = document.createElement("div");
+    novaLinha.classList.add("guess-row");
+
+    novaLinha.innerHTML = `
+        <div class="name-cell">${nomeDaPlanta}</div>
+        <div class="stat-cell">${dadosDaPlanta.precoEmSol}</div>
+        <div class="stat-cell">${dadosDaPlanta.alcance}</div>
+        <div class="stat-cell">${dadosDaPlanta.recharge}</div>
+        <div class="stat-cell">${dadosDaPlanta.familiaMenta}</div>
+        <div class="stat-cell">${dadosDaPlanta.mundo}</div>
+        <div class="stat-cell">${dadosDaPlanta.dano}</div>
+    `;
+
+    guessRows.prepend(novaLinha);
+    plantInput.value = ""
+}
