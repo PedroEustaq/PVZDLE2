@@ -1,11 +1,15 @@
 import { plants } from "./infoPlantas.js";
+import { mints } from "./infoMentas.js";
 
 const plantInput = document.getElementById("plantInput");
 const suggestions = document.getElementById("suggestions");
 const guessRows = document.getElementById("guessRows");
+const nomesDasPlantas = Object.keys(plants);
+const plantaSecreta = nomesDasPlantas[Math.floor(Math.random() * nomesDasPlantas.length)];
 
 
 console.log(plants)
+console.log("Planta secreta:", plantaSecreta);
 /*
 const plants = [
     { name: "Peashooter", world: "Planta basica" },
@@ -31,7 +35,6 @@ function renderizarSugestoes(list) {
 
 function filterPlants(value) {
     const textoDigitado = value.trim().toLowerCase();
-    const nomesDasPlantas = Object.keys(plants);
     const plantasFiltradas = [];
 
     for (let i = 0; i < nomesDasPlantas.length; i++) {
@@ -53,6 +56,68 @@ function filterPlants(value) {
 
 function closeSuggestions() {
     suggestions.classList.remove("is-open");
+}
+
+function pegarImagemDoMundo(nomeDoMundo) {
+    if (nomeDoMundo === "Ancient Egypt") {
+        return "Worlds/Ancient_Egypt_world_map_icon.webp";
+    } else if (nomeDoMundo === "Pirate Seas") {
+        return "Worlds/Pirate_Seas_World_Map_Icon.webp";
+    } else if (nomeDoMundo === "Wild West") {
+        return "Worlds/Wild_West_World_Map_Icon.webp";
+    } else if (nomeDoMundo === "Frostbite Caves") {
+        return "Worlds/Frostbite_Caves_World_Map_Icon.webp";
+    } else if (nomeDoMundo === "Lost City") {
+        return "Worlds/Lost_City_World_Map_Icon.webp";
+    } else if (nomeDoMundo === "Far Future") {
+        return "Worlds/Far_Future_World_Map_Icon.webp";
+    } else if (nomeDoMundo === "Dark Ages") {
+        return "Worlds/Nomoondarkages.webp";
+    } else if (nomeDoMundo === "Neon Mixtape Tour") {
+        return "Worlds/Neon_Mixtape_Tour.webp";
+    } else if (nomeDoMundo === "Jurassic Marsh") {
+        return "Worlds/No_White_Edge_Jurassic_Marsh.webp";
+    } else if (nomeDoMundo === "Big Wave Beach") {
+        return "Worlds/Big_Wave_Beach_World_Map_Icon.webp";
+    } else if (nomeDoMundo === "Modern Day") {
+        return "Worlds/Modern_Day_World_Map_Icon.webp";
+    }
+
+    return null;
+}
+
+function pegarImagemDaMenta(nomeDaMenta) {
+    if (nomeDaMenta === "Ail-mint") {
+        return mints["Ail-mint"].imagem;
+    } else if (nomeDaMenta === "Appease-mint") {
+        return mints["Appease-mint"].imagem;
+    } else if (nomeDaMenta === "Arma-mint") {
+        return mints["Arma-mint"].imagem;
+    } else if (nomeDaMenta === "Bombard-mint") {
+        return mints["Bombard-mint"].imagem;
+    } else if (nomeDaMenta === "Conceal-mint") {
+        return mints["Conceal-mint"].imagem;
+    } else if (nomeDaMenta === "Contain-mint") {
+        return mints["Contain-mint"].imagem;
+    } else if (nomeDaMenta === "Enchant-mint") {
+        return mints["Enchant-mint"].imagem;
+    } else if (nomeDaMenta === "Enforce-mint") {
+        return mints["Enforce-mint"].imagem;
+    } else if (nomeDaMenta === "Enlighten-mint") {
+        return mints["Enlighten-mint"].imagem;
+    } else if (nomeDaMenta === "Fila-mint") {
+        return mints["Fila-mint"].imagem;
+    } else if (nomeDaMenta === "Pepper-mint") {
+        return mints["Pepper-mint"].imagem;
+    } else if (nomeDaMenta === "Reinforce-mint") {
+        return mints["Reinforce-mint"].imagem;
+    } else if (nomeDaMenta === "Spear-mint") {
+        return mints["Spear-mint"].imagem;
+    } else if (nomeDaMenta === "Winter-mint") {
+        return mints["Winter-mint"].imagem;
+    }
+
+    return null;
 }
 
 // Quando o usuario clicar no input digitar e começar a digitar
@@ -91,18 +156,40 @@ document.addEventListener("click", (event) => {
 
 function registrarTentativa(nomeDaPlanta) {
     const dadosDaPlanta = plants[nomeDaPlanta];
+    const dadosDaPlantaSecreta = plants[plantaSecreta];
+    const imagemDoMundo = pegarImagemDoMundo(dadosDaPlanta.mundo);
+    const imagemDaMenta = pegarImagemDaMenta(dadosDaPlanta.familiaMenta);
+
+    const classeNome = nomeDaPlanta === plantaSecreta ? "is-match" : "is-miss";
+    const classePreco = dadosDaPlanta.precoEmSol === dadosDaPlantaSecreta.precoEmSol ? "is-match" : "is-miss";
+    const classeAlcance = dadosDaPlanta.alcance === dadosDaPlantaSecreta.alcance ? "is-match" : "is-miss";
+    const classeRecharge = dadosDaPlanta.recharge === dadosDaPlantaSecreta.recharge ? "is-match" : "is-miss";
+    const classeFamilia = dadosDaPlanta.familiaMenta === dadosDaPlantaSecreta.familiaMenta ? "is-match" : "is-miss";
+    const classeMundo = dadosDaPlanta.mundo === dadosDaPlantaSecreta.mundo ? "is-match" : "is-miss";
+    const classeDano = dadosDaPlanta.dano === dadosDaPlantaSecreta.dano ? "is-match" : "is-miss";
+
+    if (guessRows.querySelector(".empty-row")) {
+        guessRows.innerHTML = "";
+    }
 
     const novaLinha = document.createElement("div");
     novaLinha.classList.add("guess-row");
 
+
+    
     novaLinha.innerHTML = `
-        <div class="name-cell">${nomeDaPlanta}</div>
-        <div class="stat-cell">${dadosDaPlanta.precoEmSol}</div>
-        <div class="stat-cell">${dadosDaPlanta.alcance}</div>
-        <div class="stat-cell">${dadosDaPlanta.recharge}</div>
-        <div class="stat-cell">${dadosDaPlanta.familiaMenta}</div>
-        <div class="stat-cell">${dadosDaPlanta.mundo}</div>
-        <div class="stat-cell">${dadosDaPlanta.dano}</div>
+        <div class="name-cell ${classeNome}">${nomeDaPlanta} <img src="${dadosDaPlanta.perfil}" alt="${nomeDaPlanta}"></div>
+        <div class="stat-cell ${classePreco}">${dadosDaPlanta.precoEmSol}</div>
+        <div class="stat-cell ${classeAlcance}">${dadosDaPlanta.alcance}</div>
+        <div class="stat-cell ${classeRecharge}">${dadosDaPlanta.recharge}</div>
+        <div class="stat-cell ${classeFamilia}">
+            ${imagemDaMenta ? `<img src="${imagemDaMenta}" alt="${dadosDaPlanta.familiaMenta}">` : ""}
+            <span>${dadosDaPlanta.familiaMenta}</span>
+        </div>
+        <div class="stat-cell world-cell ${classeMundo}">
+            ${imagemDoMundo ? `<img src="${imagemDoMundo}" alt="${dadosDaPlanta.mundo}">` : ""}
+        </div>
+        <div class="stat-cell ${classeDano}">${dadosDaPlanta.dano}</div>
     `;
 
     guessRows.prepend(novaLinha);

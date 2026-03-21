@@ -415,6 +415,7 @@ body::before {
 .guess-row {
     display: grid;
     grid-template-columns: var(--table-columns);
+    max-height: 200px;
 }
 
 .guess-cell,
@@ -471,16 +472,14 @@ body::before {
 
 .name-cell.is-match,
 .stat-cell.is-match {
-    background:
-        linear-gradient(180deg, rgba(83, 148, 61, 0.4), rgba(48, 95, 40, 0.3)),
-        rgba(17, 29, 11, 0.36);
+    background-color: #10860c;
+        border: 1px solid greenyellow;
 }
 
-.name-cell.is-miss,
+
 .stat-cell.is-miss {
-    background:
-        linear-gradient(180deg, rgba(153, 72, 54, 0.34), rgba(94, 40, 33, 0.26)),
-        rgba(17, 29, 11, 0.36);
+    background-color: rgba(193, 10, 10, 0.218);
+    border: 1px solid red;
 }
 
 .plant-chip {
@@ -549,6 +548,18 @@ body::before {
     background-image: url("DownArrow.svg");
 }
 
+.world-cell {
+    max-height: 150px;
+    overflow: hidden;
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+    justify-content: start;
+}
+
+.world-cell img{
+    height: 190px;
+}
 .world-chip {
     display: flex;
     flex-direction: column;
