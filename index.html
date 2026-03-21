@@ -4,85 +4,59 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PVZDLE</title>
+    <title>PVZdle</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
     <main class="app-shell">
-        <section class="hero-card">
-            <div class="hero-copy">
-                <p class="eyebrow">PVZDLE</p>
-                <h1>Descubra a planta secreta</h1>
-                <p class="hero-text">
-                    Um Wordle inspirado em Plants vs. Zombies 2. Busque pelo nome em ingles,
-                    escolha o seed packet certo e compare os atributos ate encontrar a resposta.
-                </p>
-            </div>
-
-            <div class="status-grid" aria-label="Status da partida">
-                <article class="status-pill">
-                    <span class="status-label">Palpites</span>
-                    <strong id="guessCount">0</strong>
-                </article>
-                <article class="status-pill">
-                    <span class="status-label">Status</span>
-                    <strong id="gameStateLabel">Carregando</strong>
-                </article>
-            </div>
-        </section>
-
         <section class="game-panel">
+
+
             <section class="search-card">
                 <form id="guessForm" class="search-form" autocomplete="off">
                     <div class="input-stack">
-                        <label class="input-label" for="plantInput">Buscar planta</label>
-                        <input id="plantInput" type="text"
-                            placeholder="Digite em ingles: Sunflower, Peashooter..." />
-                        <div id="suggestions" class="suggestions" role="listbox"
-                            aria-label="Sugestoes de plantas"></div>
+                        <input id="plantInput" type="text" placeholder="Ex: Peashooter">
+                        <div id="suggestions" class="suggestions"></div>
                     </div>
 
                     <div class="action-stack">
-                        <button id="guessButton" type="submit">Ver seed packets</button>
-                        <button id="newGameButton" class="secondary-button" type="button">Nova partida</button>
+                        <button id="guessButton" type="submit">Tentar</button>
                     </div>
                 </form>
-
-                <p id="helperText" class="helper-text">
-                    Digite o nome da planta, veja os seed packets sugeridos e clique no correto para
-                    registrar o palpite na tabela.
-                </p>
-                <p id="feedback" class="feedback" aria-live="polite"></p>
             </section>
 
+
+
+
+            
             <section class="table-card">
                 <div class="table-headline">
                     <div>
-                        <p class="eyebrow">Comparador</p>
-                        <h2>Tabela de Palpites</h2>
+                        <p class="eyebrow">Comparacao</p>
+                        <h2>Suas tentativas</h2>
                     </div>
                     <p class="table-note">
-                        Verde significa valor correto. Vermelho indica que ainda nao bateu.
-                        Nos numeros, as setas mostram se a resposta secreta esta acima ou abaixo.
+                        Compare preco, alcance, recarga, familia, mundo e dano ate encontrar a planta secreta.
                     </p>
                 </div>
 
                 <div class="table-wrap">
-                    <div class="guess-table" role="table" aria-label="Tabela de palpites">
-                        <div class="guess-header" role="row">
-                            <div class="guess-cell guess-cell-name" role="columnheader">Planta</div>
-                            <div class="guess-cell" role="columnheader">Sol</div>
-                            <div class="guess-cell" role="columnheader">Alcance</div>
-                            <div class="guess-cell" role="columnheader">Recarga</div>
-                            <div class="guess-cell" role="columnheader">Familia</div>
-                            <div class="guess-cell" role="columnheader">Mundo</div>
-                            <div class="guess-cell" role="columnheader">Dano</div>
+                    <div class="guess-table">
+                        <div class="guess-header">
+                            <div class="guess-cell guess-cell-name">Planta</div>
+                            <div class="guess-cell">Preco</div>
+                            <div class="guess-cell">Alcance</div>
+                            <div class="guess-cell">Recarga</div>
+                            <div class="guess-cell">Familia</div>
+                            <div class="guess-cell">Mundo</div>
+                            <div class="guess-cell">Dano</div>
                         </div>
-                        <div id="guessTableBody" class="guess-body" role="rowgroup">
+
+                        <div id="guessRows">
                             <div class="empty-row">
                                 <div class="empty-row-content">
-                                    Nenhum palpite ainda. Digite o nome de uma planta e escolha o seed packet.
+                                    Sua primeira tentativa vai aparecer aqui.
                                 </div>
                             </div>
                         </div>
@@ -92,7 +66,8 @@
         </section>
     </main>
 
-    <script src="script.js"></script>
+<script type="module" src="script.js"></script>
+
 </body>
 
 </html>

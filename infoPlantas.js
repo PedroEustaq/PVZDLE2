@@ -1,4 +1,4 @@
-{
+export const plants = {
   "Peashooter": {
     "precoEmSol": 100,
     "alcance": "Straight",

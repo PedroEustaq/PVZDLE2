@@ -58,9 +58,11 @@ body::before {
 }
 
 .app-shell {
-    width: min(1180px, calc(100% - 32px));
-    margin: 0 auto;
-    padding: 28px 0 44px;
+    width: 100%;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    align-items: center;
 }
 
 .hero-card,
@@ -168,6 +170,7 @@ body::before {
 .game-panel {
     display: flex;
     flex-direction: column;
+    width: 70%;
     gap: 20px;
 }
 
@@ -186,6 +189,7 @@ body::before {
 }
 
 .input-stack {
+    position: relative;
     min-width: 0;
     display: flex;
     flex-direction: column;
@@ -295,16 +299,24 @@ body::before {
 
 .suggestions {
     display: none;
-    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-    gap: 12px;
-    padding: 14px;
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    gap: 8px;
+    padding: 10px;
     border-radius: 18px;
     border: 1px solid rgba(255, 224, 135, 0.22);
-    background: rgba(7, 17, 11, 0.74);
+    background: rgba(7, 17, 11, 0.96);
+    max-height: 260px;
+    overflow-y: auto;
+    z-index: 20;
+    box-shadow: var(--shadow-md);
 }
 
 .suggestions.is-open {
-    display: grid;
+    display: flex;
+    flex-flow:  row nowrap;
 }
 
 .packet-suggestion {
@@ -314,7 +326,7 @@ body::before {
     width: 100%;
     padding: 10px 12px;
     border: 1px solid rgba(255, 223, 136, 0.16);
-    border-radius: 18px;
+    border-radius: 14px;
     background: linear-gradient(180deg, rgba(47, 67, 26, 0.9), rgba(28, 39, 16, 0.96));
     color: var(--text-main);
     cursor: pointer;
@@ -589,87 +601,4 @@ body::before {
     background: rgba(17, 29, 11, 0.22);
     color: var(--text-soft);
     text-align: center;
-}
-
-@media (max-width: 900px) {
-    .hero-card {
-        grid-template-columns: 1fr;
-    }
-
-    .status-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .table-headline {
-        flex-direction: column;
-        align-items: start;
-    }
-
-    .table-note {
-        max-width: none;
-    }
-}
-
-@media (max-width: 720px) {
-    .app-shell {
-        width: min(100% - 18px, 1180px);
-        padding-top: 18px;
-    }
-
-    .hero-card,
-    .search-card,
-    .table-card {
-        border-radius: 22px;
-    }
-
-    .hero-card,
-    .search-card {
-        padding: 18px;
-    }
-
-    .search-card {
-        position: static;
-    }
-
-    .search-form {
-        grid-template-columns: 1fr;
-    }
-
-    .action-stack {
-        width: 100%;
-    }
-
-    #guessButton,
-    .secondary-button {
-        width: 100%;
-        min-width: 0;
-    }
-
-    .status-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .suggestions {
-        grid-template-columns: 1fr;
-    }
-
-    .packet-suggestion {
-        padding: 10px;
-    }
-
-    .packet-figure {
-        width: 64px;
-        height: 64px;
-    }
-
-    .guess-table {
-        min-width: 960px;
-    }
-
-    .guess-cell,
-    .name-cell,
-    .stat-cell {
-        min-height: 102px;
-        padding: 14px 12px;
-    }
 }
