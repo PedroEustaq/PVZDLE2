@@ -1,0 +1,1037 @@
+{
+  "A.K.E.E.": {
+    "url": "https://plantsvszombies.fandom.com/wiki/A.K.E.E.",
+    "nomes": {
+      "english": "A.K.E.E.",
+      "brazilian_portuguese": "A.K.E.E.",
+      "spanish": "AKEE",
+      "french": "AKI",
+      "german": "A.K.E.E.",
+      "italian": "A.K.E.E.",
+      "japanese": "アキー",
+      "korean": null,
+      "russian": "А.К.И.",
+      "simplified_chinese": "阿.开.木.木."
+    }
+  },
+  "Banana Launcher": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Banana_Launcher",
+    "nomes": {
+      "english": "Banana Launcher",
+      "brazilian_portuguese": "Lança-bananas",
+      "spanish": "Lanzaplátanos",
+      "french": "Lance-bananes",
+      "german": "Bananenwerfer",
+      "italian": "Lanciabanane",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "香蕉火箭炮"
+    }
+  },
+  "Bloomerang": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Bloomerang_(PvZ2)",
+    "nomes": {
+      "english": "Bloomerang",
+      "brazilian_portuguese": "Flormerangue",
+      "spanish": "Bumerán",
+      "french": "Boomerang floral",
+      "german": "Blumerang",
+      "italian": "Lillàmerang",
+      "japanese": "ブルーメラング",
+      "korean": null,
+      "russian": "Цветущий бумеранг",
+      "simplified_chinese": "回旋镖射手"
+    }
+  },
+  "Blover": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Blover_(PvZ2)",
+    "nomes": {
+      "english": "Blover",
+      "brazilian_portuguese": "Turbinada",
+      "spanish": "Trebolador",
+      "french": "Trouffle",
+      "german": "Wehblatt",
+      "italian": "Trifogliatore",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "三叶草"
+    }
+  },
+  "Bonk Choy": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Bonk_Choy_(PvZ2)",
+    "nomes": {
+      "english": "Bonk Choy",
+      "brazilian_portuguese": "Repolho-boxeador",
+      "spanish": "Bonk Choi",
+      "french": "Tape choï",
+      "german": "Pack Choi",
+      "italian": "Cavolbotto",
+      "japanese": null,
+      "korean": null,
+      "russian": "Бокс-чой",
+      "simplified_chinese": "菜问"
+    }
+  },
+  "Bowling Bulb": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Bowling_Bulb",
+    "nomes": {
+      "english": "Bowling Bulb",
+      "brazilian_portuguese": "Bulboliche",
+      "spanish": "Bulbo de bolera",
+      "french": "Bulbe de bowling",
+      "german": "Bowlingknolle",
+      "italian": "Bulbo da bowling",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "保龄泡泡"
+    }
+  },
+  "Cabbage-pult": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Cabbage-pult_(PvZ2)",
+    "nomes": {
+      "english": "Cabbage-pult",
+      "brazilian_portuguese": "Repolhopulta",
+      "spanish": "Coltapulta",
+      "french": "Cata-chou",
+      "german": "Kohlapult",
+      "italian": "Cavolpulta",
+      "japanese": "キャベツパルト",
+      "korean": null,
+      "russian": "Кочанопульта",
+      "simplified_chinese": "卷心菜投手"
+    }
+  },
+  "Celery Stalker": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Celery_Stalker",
+    "nomes": {
+      "english": "Celery Stalker",
+      "brazilian_portuguese": "Aipo Algoz",
+      "spanish": "Apio furtivo",
+      "french": "Harcéleri",
+      "german": "Lauer-Sellerie",
+      "italian": "Sedano stalker",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "潜伏芹菜"
+    }
+  },
+  "Chard Guard": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Chard_Guard",
+    "nomes": {
+      "english": "Chard Guard",
+      "brazilian_portuguese": "Beteguarda",
+      "spanish": "Guardacelga",
+      "french": "Cardon-baston",
+      "german": "Mangold-Mangler",
+      "italian": "Guardia bietola",
+      "japanese": null,
+      "korean": null,
+      "russian": "Мангольд-страж",
+      "simplified_chinese": "甜菜护卫"
+    }
+  },
+  "Cherry Bomb": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Cherry_Bomb_(PvZ2)",
+    "nomes": {
+      "english": "Cherry Bomb",
+      "brazilian_portuguese": "Cerejas-bomba",
+      "spanish": "Petacereza",
+      "french": "Bombe cerise",
+      "german": "Kirschbombe",
+      "italian": "Ciliegie esplosive",
+      "japanese": null,
+      "korean": null,
+      "russian": "Вишнёвая бомба",
+      "simplified_chinese": "樱桃炸弹"
+    }
+  },
+  "Chili Bean": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Chili_Bean_(PvZ2)",
+    "nomes": {
+      "english": "Chili Bean",
+      "brazilian_portuguese": "Feijão Picante",
+      "spanish": "Frijol",
+      "french": "Fayot péteur",
+      "german": "Chilibohne",
+      "italian": "Fagiolotto",
+      "japanese": null,
+      "korean": null,
+      "russian": "Чили боб",
+      "simplified_chinese": "巴豆"
+    }
+  },
+  "Citron": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Citron_(PvZ2)",
+    "nomes": {
+      "english": "Citron",
+      "brazilian_portuguese": "Cidra",
+      "spanish": "Pomelo",
+      "french": "Cédrat",
+      "german": "Zedrate",
+      "italian": "Cedro",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "充能柚子"
+    }
+  },
+  "Coconut Cannon": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Coconut_Cannon_(PvZ2)",
+    "nomes": {
+      "english": "Coconut Cannon",
+      "brazilian_portuguese": "Canhão de Coco",
+      "spanish": "Cococañón",
+      "french": "Coco-canon",
+      "german": "Kokosnusskanone",
+      "italian": "Cannone sparacocco",
+      "japanese": null,
+      "korean": null,
+      "russian": "Кокосовая пушка",
+      "simplified_chinese": "椰子加农炮"
+    }
+  },
+  "Dusk Lobber": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Dusk_Lobber",
+    "nomes": {
+      "english": "Dusk Lobber",
+      "brazilian_portuguese": "Morteira",
+      "spanish": "Lanzadora oscura",
+      "french": "Bulbe à bombes",
+      "german": "Schattenlupfer",
+      "italian": "Alzatrice crepuscolare",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "幽暮投手"
+    }
+  },
+  "E.M.Peach": {
+    "url": "https://plantsvszombies.fandom.com/wiki/E.M.Peach_(PvZ2)",
+    "nomes": {
+      "english": "E.M.Peach",
+      "brazilian_portuguese": "Pêss.E.M.",
+      "spanish": "P.E.Melocotonético",
+      "french": "Pêche IEM",
+      "german": "E.M.Pfirsich",
+      "italian": "E.M.Pesca",
+      "japanese": null,
+      "korean": null,
+      "russian": "Э.М. Персик",
+      "simplified_chinese": "脉冲黄桃"
+    }
+  },
+  "Endurian": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Endurian_(PvZ2)",
+    "nomes": {
+      "english": "Endurian",
+      "brazilian_portuguese": "Cendurião",
+      "spanish": "Endurián",
+      "french": "Endurian",
+      "german": "Endurian",
+      "italian": "Durione",
+      "japanese": null,
+      "korean": null,
+      "russian": "Терпящий дуриан",
+      "simplified_chinese": "榴莲"
+    }
+  },
+  "Fume-shroom": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Fume-shroom_(PvZ2)",
+    "nomes": {
+      "english": "Fume-shroom",
+      "brazilian_portuguese": "Gasogumelo",
+      "spanish": "Humoseta",
+      "french": "Champi-fumée",
+      "german": "Stinkpilz",
+      "italian": "Fumporcino",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "大喷菇"
+    }
+  },
+  "Garlic": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Garlic_(PvZ2)",
+    "nomes": {
+      "english": "Garlic",
+      "brazilian_portuguese": "Alho",
+      "spanish": "Ajo",
+      "french": "Aïe-aïe ail",
+      "german": "Knoblauch",
+      "italian": "Aglio",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "大蒜"
+    }
+  },
+  "Gold Leaf": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Gold_Leaf",
+    "nomes": {
+      "english": "Gold Leaf",
+      "brazilian_portuguese": "Folha de Ouro",
+      "spanish": "Hoja dorada",
+      "french": "Feuille d'or",
+      "german": "Goldblatt",
+      "italian": "Foglia d'oro",
+      "japanese": null,
+      "korean": null,
+      "russian": "Золотой лист",
+      "simplified_chinese": "黄金叶"
+    }
+  },
+  "Grave Buster": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Grave_Buster_(PvZ2)",
+    "nomes": {
+      "english": "Grave Buster",
+      "brazilian_portuguese": "Come-cova",
+      "spanish": "Comepiedras",
+      "french": "Éclateur de tombes",
+      "german": "Grabfresser",
+      "italian": "Mangiatombe",
+      "japanese": null,
+      "korean": null,
+      "russian": "Могильный разрушитель",
+      "simplified_chinese": "噬碑藤"
+    }
+  },
+  "Grimrose": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Grimrose",
+    "nomes": {
+      "english": "Grimrose",
+      "brazilian_portuguese": "Coveirosa",
+      "spanish": "Siniestrosa",
+      "french": "NécRose",
+      "german": "Friemel",
+      "italian": "Rosarcigna",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "暗樱草"
+    }
+  },
+  "Guacodile": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Guacodile",
+    "nomes": {
+      "english": "Guacodile",
+      "brazilian_portuguese": "Guacodilo",
+      "spanish": "Guacadrilo",
+      "french": "Guacacroco",
+      "german": "Guakodil",
+      "italian": "Guacodrillo",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "鳄梨"
+    }
+  },
+  "Hot Potato": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Hot_Potato",
+    "nomes": {
+      "english": "Hot Potato",
+      "brazilian_portuguese": "Batata Quente",
+      "spanish": "Papa caliente",
+      "french": "Patate chaude",
+      "german": "Heiße Kartoffel",
+      "italian": "Tubero ardente",
+      "japanese": null,
+      "korean": null,
+      "russian": "Горячая картошка",
+      "simplified_chinese": "烤马铃薯"
+    }
+  },
+  "Iceberg Lettuce": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Iceberg_Lettuce",
+    "nomes": {
+      "english": "Iceberg Lettuce",
+      "brazilian_portuguese": "Alfaiceberg",
+      "spanish": "Lechuga iceberg",
+      "french": "Salade glaciaire",
+      "german": "Eisbergsalat",
+      "italian": "Lattuga iceberg",
+      "japanese": null,
+      "korean": null,
+      "russian": "Морозный салат",
+      "simplified_chinese": "冰冻生菜"
+    }
+  },
+  "Infi-nut": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Infi-nut",
+    "nomes": {
+      "english": "Infi-nut",
+      "brazilian_portuguese": "Infinoz",
+      "spanish": "Nuez infinita",
+      "french": "Infini-noix",
+      "german": "Unend-Nuss",
+      "italian": "Infi-noce",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "全息坚果"
+    }
+  },
+  "Intensive Carrot": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Intensive_Carrot",
+    "nomes": {
+      "english": "Intensive Carrot",
+      "brazilian_portuguese": "Cenoura do Poder",
+      "spanish": "Zanahoria intensiva",
+      "french": "Médicarotte",
+      "german": "Intensiv-Karotte",
+      "italian": "Carota intensiva",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "复活萝卜"
+    }
+  },
+  "Kernel-pult": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Kernel-pult_(PvZ2)",
+    "nomes": {
+      "english": "Kernel-pult",
+      "brazilian_portuguese": "Milhopulta",
+      "spanish": "Lanzamaíz",
+      "french": "Cata-graine",
+      "german": "Kornapult",
+      "italian": "Chiccopulta",
+      "japanese": null,
+      "korean": null,
+      "russian": "Кукураза-пульта",
+      "simplified_chinese": "玉米投手"
+    }
+  },
+  "Laser Bean": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Laser_Bean_(PvZ2)",
+    "nomes": {
+      "english": "Laser Bean",
+      "brazilian_portuguese": "Feijão Laser",
+      "spanish": "Frijol láser",
+      "french": "Fayot laser",
+      "german": "Laserbohne",
+      "italian": "Fagiolo laser",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "激光豆"
+    }
+  },
+  "Lightning Reed": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Lightning_Reed_(PvZ2)",
+    "nomes": {
+      "english": "Lightning Reed",
+      "brazilian_portuguese": "Junco-relâmpago",
+      "spanish": "Junco eléctrico",
+      "french": "Arc électrique",
+      "german": "Blitzschilf",
+      "italian": "Canna fulminante",
+      "japanese": null,
+      "korean": null,
+      "russian": "Электро-камыш",
+      "simplified_chinese": "闪电芦苇"
+    }
+  },
+  "Lily Pad": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Lily_Pad_(PvZ2)",
+    "nomes": {
+      "english": "Lily Pad",
+      "brazilian_portuguese": "Vitória-régia",
+      "spanish": "Nenúfar",
+      "french": "Nénuphar",
+      "german": "Seerosenblatt",
+      "italian": "Foglia di ninfea",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "莲叶"
+    }
+  },
+  "Magnet-shroom": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Magnet-shroom_(PvZ2)",
+    "nomes": {
+      "english": "Magnet-shroom",
+      "brazilian_portuguese": "Ímãgumelo",
+      "spanish": "Magnetoseta",
+      "french": "Champi-aimant",
+      "german": "Magnetpilz",
+      "italian": "Calamifungo",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "磁力菇"
+    }
+  },
+  "Magnifying Grass": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Magnifying_Grass_(PvZ2)",
+    "nomes": {
+      "english": "Magnifying Grass",
+      "brazilian_portuguese": "Lente de Grama",
+      "spanish": "Hierba lupa",
+      "french": "Loupe végétale",
+      "german": "Vergrößerungsgras",
+      "italian": "Superba",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "棱镜草"
+    }
+  },
+  "Melon-pult": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Melon-pult_(PvZ2)",
+    "nomes": {
+      "english": "Melon-pult",
+      "brazilian_portuguese": "Melancipulta",
+      "spanish": "Melonpulta",
+      "french": "Cata-melon",
+      "german": "Melonapult",
+      "italian": "Cocopulta",
+      "japanese": null,
+      "korean": null,
+      "russian": "Арбузопульта",
+      "simplified_chinese": "西瓜投手"
+    }
+  },
+  "Moonflower": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Moonflower",
+    "nomes": {
+      "english": "Moonflower",
+      "brazilian_portuguese": "Dama-da-noite",
+      "spanish": "Flor lunar",
+      "french": "Herbe aux fous",
+      "german": "Mondblume",
+      "italian": "Fiore di luna",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "月光花"
+    }
+  },
+  "Nightshade": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Nightshade",
+    "nomes": {
+      "english": "Nightshade",
+      "brazilian_portuguese": "Beladona Sombria",
+      "spanish": "Solanácea",
+      "french": "Bouton-noir",
+      "german": "Nachtschatten",
+      "italian": "Notturnombra",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "夜影龙葵"
+    }
+  },
+  "Pea Pod": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Pea_Pod",
+    "nomes": {
+      "english": "Pea Pod",
+      "brazilian_portuguese": "Vagem",
+      "spanish": "Vaina",
+      "french": "Cosse de Pois",
+      "german": "Erbsenhülse",
+      "italian": "Baccello",
+      "japanese": null,
+      "korean": "콩 꼬투리",
+      "russian": "Стручок Гороха",
+      "simplified_chinese": "豌豆荚"
+    }
+  },
+  "Peashooter": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Peashooter_(PvZ2)",
+    "nomes": {
+      "english": "Peashooter",
+      "brazilian_portuguese": "Disparervilha",
+      "spanish": "Lanzaguisantes",
+      "french": "Pisto-pois",
+      "german": "Erbsenkanone",
+      "italian": "Sparasemi",
+      "japanese": "ピーシューター",
+      "korean": "완두콩 슈터",
+      "russian": "Горохострел",
+      "simplified_chinese": "豌豆射手"
+    }
+  },
+  "Pepper-pult": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Pepper-pult",
+    "nomes": {
+      "english": "Pepper-pult",
+      "brazilian_portuguese": "Pimentapulta",
+      "spanish": "Lanzachiles",
+      "french": "Cata-poivron",
+      "german": "Paprikatapult",
+      "italian": "Peperonpulta",
+      "japanese": null,
+      "korean": null,
+      "russian": "Перцопульта",
+      "simplified_chinese": "辣椒投手"
+    }
+  },
+  "Perfume-shroom": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Perfume-shroom",
+    "nomes": {
+      "english": "Perfume-shroom",
+      "brazilian_portuguese": "Perfugumelo",
+      "spanish": "Seta perfumada",
+      "french": "Champi-parfum",
+      "german": "Parfümpilz",
+      "italian": "Profumporcino",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "香水蘑菇"
+    }
+  },
+  "Phat Beet": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Phat_Beet",
+    "nomes": {
+      "english": "Phat Beet",
+      "brazilian_portuguese": "Beat Rhaba",
+      "spanish": "Remolacha tremenda",
+      "french": "BetteGrave",
+      "german": "Fette Bete",
+      "italian": "Barbanvedi",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "魔音甜菜"
+    }
+  },
+  "Potato Mine": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Potato_Mine_(PvZ2)",
+    "nomes": {
+      "english": "Potato Mine",
+      "brazilian_portuguese": "Batatamina",
+      "spanish": "Papapum",
+      "french": "Mine patate",
+      "german": "Kartoffelmine",
+      "italian": "Tubero esplosivo",
+      "japanese": null,
+      "korean": null,
+      "russian": "Картофельная мина",
+      "simplified_chinese": "土豆地雷"
+    }
+  },
+  "Primal Peashooter": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Primal_Peashooter",
+    "nomes": {
+      "english": "Primal Peashooter",
+      "brazilian_portuguese": "Disparaervilha Primitiva",
+      "spanish": "Lanzaguisantes primitivo",
+      "french": "Primo-pisto-pois",
+      "german": "Urzeit-Erbsenkanone",
+      "italian": "Sparasemi cavernicola",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "原始豌豆射手"
+    }
+  },
+  "Primal Potato Mine": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Primal_Potato_Mine",
+    "nomes": {
+      "english": "Primal Potato Mine",
+      "brazilian_portuguese": "Batatamina Primitiva",
+      "spanish": "Papapum primitiva",
+      "french": "Mine patate préhistorique",
+      "german": "Urzeit-Kartoffelmine",
+      "italian": "Tubero esplosivo cavernicolo",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "原始土豆地雷"
+    }
+  },
+  "Primal Sunflower": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Primal_Sunflower",
+    "nomes": {
+      "english": "Primal Sunflower",
+      "brazilian_portuguese": "Girassol Primitivo",
+      "spanish": "Girasol primitivo",
+      "french": "Tournesol préhistorique",
+      "german": "Urzeit-Sonnenblume",
+      "italian": "Girasole cavernicolo",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "原始向日葵"
+    }
+  },
+  "Primal Wall-nut": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Primal_Wall-nut",
+    "nomes": {
+      "english": "Primal Wall-nut",
+      "brazilian_portuguese": "Noz-obstáculo Primitiva",
+      "spanish": "Nuez primitiva",
+      "french": "Noix préhistorique",
+      "german": "Urzeit-Wall-Nuss",
+      "italian": "Muro di noce cavernicolo",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "原始坚果墙"
+    }
+  },
+  "Puff-shroom": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Puff-shroom_(PvZ2)",
+    "nomes": {
+      "english": "Puff-shroom",
+      "brazilian_portuguese": "Soprogumelo",
+      "spanish": "Seta desesporada",
+      "french": "Champi-gnon",
+      "german": "Pustepilz",
+      "italian": "Malporcino",
+      "japanese": null,
+      "korean": null,
+      "russian": "Пуфгриб",
+      "simplified_chinese": "小喷菇"
+    }
+  },
+  "Red Stinger": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Red_Stinger_(PvZ2)",
+    "nomes": {
+      "english": "Red Stinger",
+      "brazilian_portuguese": "Ferrão Escarlate",
+      "spanish": "Aguijón rojo",
+      "french": "Poison rouge",
+      "german": "Roter Stachler",
+      "italian": "Pungirossa",
+      "japanese": null,
+      "korean": null,
+      "russian": "Красное Жало",
+      "simplified_chinese": "红针花"
+    }
+  },
+  "Repeater": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Repeater_(PvZ2)",
+    "nomes": {
+      "english": "Repeater",
+      "brazilian_portuguese": "Duplervilha",
+      "spanish": "Repetidora",
+      "french": "Double pisto-pois",
+      "german": "Duplinator",
+      "italian": "Super sparasemi",
+      "japanese": null,
+      "korean": null,
+      "russian": "Повторитель",
+      "simplified_chinese": "双重射手"
+    }
+  },
+  "Rotobaga": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Rotobaga",
+    "nomes": {
+      "english": "Rotobaga",
+      "brazilian_portuguese": "Nabolhadora",
+      "spanish": "Rotinabo",
+      "french": "Rotobaga",
+      "german": "Rotorübe",
+      "italian": "Rotorabaga",
+      "japanese": null,
+      "korean": null,
+      "russian": "Вертобрюква",
+      "simplified_chinese": "旋转芜菁"
+    }
+  },
+  "Shadow-shroom": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Shadow-shroom",
+    "nomes": {
+      "english": "Shadow-shroom",
+      "brazilian_portuguese": "Sombragumelo",
+      "spanish": "Sombraseta",
+      "french": "Champi-noir",
+      "german": "Schattenpilz",
+      "italian": "Ombraporcino",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "毒影菇"
+    }
+  },
+  "Snapdragon": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Snapdragon_(PvZ2)",
+    "nomes": {
+      "english": "Snapdragon",
+      "brazilian_portuguese": "Boca-de-dragão",
+      "spanish": "Boca de dragón",
+      "french": "Gueule-de-dragon",
+      "german": "Drachenmäulchen",
+      "italian": "Bocca di drago",
+      "japanese": "スナップドラゴン",
+      "korean": null,
+      "russian": "Львиный зев",
+      "simplified_chinese": "火龙草"
+    }
+  },
+  "Spikerock": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Spikerock_(PvZ2)",
+    "nomes": {
+      "english": "Spikerock",
+      "brazilian_portuguese": "Pedra-espinho",
+      "spanish": "Pinchorroca",
+      "french": "Pierre épineuse",
+      "german": "Stachelstein",
+      "italian": "Rovo di pietra",
+      "japanese": null,
+      "korean": null,
+      "russian": "Каменные колючки",
+      "simplified_chinese": "钢地刺"
+    }
+  },
+  "Spikeweed": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Spikeweed_(PvZ2)",
+    "nomes": {
+      "english": "Spikeweed",
+      "brazilian_portuguese": "Erva-espinho",
+      "spanish": "Pinchohierba",
+      "french": "Ortie",
+      "german": "Stachelkraut",
+      "italian": "Rovo",
+      "japanese": null,
+      "korean": null,
+      "russian": "Колючки",
+      "simplified_chinese": "地刺"
+    }
+  },
+  "Split Pea": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Split_Pea_(PvZ2)",
+    "nomes": {
+      "english": "Split Pea",
+      "brazilian_portuguese": "Bidisparervilha",
+      "spanish": "Bipetidora",
+      "french": "Double pois",
+      "german": "Knallerbse",
+      "italian": "Sparasemi bidirezionale",
+      "japanese": null,
+      "korean": null,
+      "russian": "Двойной горох",
+      "simplified_chinese": "双向射手"
+    }
+  },
+  "Spore-shroom": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Spore-shroom",
+    "nomes": {
+      "english": "Spore-shroom",
+      "brazilian_portuguese": "Esporogumelos",
+      "spanish": "Seta esporada",
+      "french": "Champi-spore",
+      "german": "Sporenpilz",
+      "italian": "Sporporcino",
+      "japanese": null,
+      "korean": null,
+      "russian": "Спорогриб",
+      "simplified_chinese": "孢子菇"
+    }
+  },
+  "Spring Bean": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Spring_Bean",
+    "nomes": {
+      "english": "Spring Bean",
+      "brazilian_portuguese": "Feijão-mola",
+      "spanish": "Frijuelle",
+      "french": "Pois ressort",
+      "german": "Federbohne",
+      "italian": "Fagiolino",
+      "japanese": null,
+      "korean": null,
+      "russian": "Пружинистый боб",
+      "simplified_chinese": "弹簧豆"
+    }
+  },
+  "Stallia": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Stallia",
+    "nomes": {
+      "english": "Stallia",
+      "brazilian_portuguese": "Atordália",
+      "spanish": "Paralia",
+      "french": "Malodoplante",
+      "german": "Stinkeblüte",
+      "italian": "Dalia",
+      "japanese": null,
+      "korean": null,
+      "russian": "Георгина",
+      "simplified_chinese": "大丽菊"
+    }
+  },
+  "Stunion": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Stunion",
+    "nomes": {
+      "english": "Stunion",
+      "brazilian_portuguese": "Cebafão",
+      "spanish": "Cebolla aturdidora",
+      "french": "Chlingognion",
+      "german": "Zwierbel",
+      "italian": "Pesticipolla",
+      "japanese": null,
+      "korean": null,
+      "russian": "Ошеломительный лук",
+      "simplified_chinese": "眩晕洋葱"
+    }
+  },
+  "Sun Bean": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Sun_Bean",
+    "nomes": {
+      "english": "Sun Bean",
+      "brazilian_portuguese": "Feijão Solar",
+      "spanish": "Frijol solar",
+      "french": "Fayot soleil",
+      "german": "Sonnenbohne",
+      "italian": "Fagiolo solare",
+      "japanese": "サンビーン",
+      "korean": null,
+      "russian": "Солнечная фасоль",
+      "simplified_chinese": "阳光豆"
+    }
+  },
+  "Sun-shroom": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Sun-shroom_(PvZ2)",
+    "nomes": {
+      "english": "Sun-shroom",
+      "brazilian_portuguese": "Solargumelo",
+      "spanish": "Seta solar",
+      "french": "Champi-soleil",
+      "german": "Sonnenpilz",
+      "italian": "Buonporcino",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "阳光菇"
+    }
+  },
+  "Sunflower": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Sunflower_(PvZ2)",
+    "nomes": {
+      "english": "Sunflower",
+      "brazilian_portuguese": "Girassol",
+      "spanish": "Girasol",
+      "french": "Tournesol",
+      "german": "Sonnenblume",
+      "italian": "Girasole",
+      "japanese": "サンフラワー",
+      "korean": "해바라기",
+      "russian": "Подсолнух",
+      "simplified_chinese": "向日葵"
+    }
+  },
+  "Tall-nut": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Tall-nut_(PvZ2)",
+    "nomes": {
+      "english": "Tall-nut",
+      "brazilian_portuguese": "Noz Gigante",
+      "spanish": "Nuez cáscara-rabias",
+      "french": "Grande noix",
+      "german": "Hochwall-Nuss",
+      "italian": "Barriera di noce",
+      "japanese": null,
+      "korean": null,
+      "russian": "Высокий орех",
+      "simplified_chinese": "高坚果"
+    }
+  },
+  "Tangle Kelp": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Tangle_Kelp_(PvZ2)",
+    "nomes": {
+      "english": "Tangle Kelp",
+      "brazilian_portuguese": "Emaranhalga",
+      "spanish": "Zampalga",
+      "french": "Varech constricteur",
+      "german": "Schlingtang",
+      "italian": "Alga kombu",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "缠绕水草"
+    }
+  },
+  "Threepeater": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Threepeater_(PvZ2)",
+    "nomes": {
+      "english": "Threepeater",
+      "brazilian_portuguese": "Triplervilha",
+      "spanish": "Tripitidora",
+      "french": "Triple pisto-pois",
+      "german": "Triplinator",
+      "italian": "Tripla sparasemi",
+      "japanese": null,
+      "korean": null,
+      "russian": "Тристрел",
+      "simplified_chinese": "三重射手"
+    }
+  },
+  "Thyme Warp": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Thyme_Warp",
+    "nomes": {
+      "english": "Thyme Warp",
+      "brazilian_portuguese": "Cronotomilho",
+      "spanish": "Tomillo tiempillo",
+      "french": "Intermi-thym",
+      "german": "Eigenthymian",
+      "italian": "Timotrasportatore",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "逆时草"
+    }
+  },
+  "Tile Turnip": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Tile_Turnip",
+    "nomes": {
+      "english": "Tile Turnip",
+      "brazilian_portuguese": "Quadranabo",
+      "spanish": "Rábano casillero",
+      "french": "Navet à case",
+      "german": "Feldrübe",
+      "italian": "Rapa-zolla",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "瓷砖萝卜"
+    }
+  },
+  "Twin Sunflower": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Twin_Sunflower_(PvZ2)",
+    "nomes": {
+      "english": "Twin Sunflower",
+      "brazilian_portuguese": "Girassóis gêmeos",
+      "spanish": "Birasol",
+      "french": "Double tournesol",
+      "german": "Doppelsonnenblume",
+      "italian": "Girasoli gemelli",
+      "japanese": null,
+      "korean": null,
+      "russian": "Двойной подсолнух",
+      "simplified_chinese": "双胞向日葵"
+    }
+  },
+  "Wall-nut": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Wall-nut_(PvZ2)",
+    "nomes": {
+      "english": "Wall-nut",
+      "brazilian_portuguese": "Noz-obstáculo",
+      "spanish": "Nuez",
+      "french": "Noix",
+      "german": "Wall-Nuss",
+      "italian": "Muro di noce",
+      "japanese": null,
+      "korean": null,
+      "russian": "Стенорех",
+      "simplified_chinese": "坚果"
+    }
+  },
+  "Winter Melon": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Winter_Melon_(PvZ2)",
+    "nomes": {
+      "english": "Winter Melon",
+      "brazilian_portuguese": "Gelancia",
+      "spanish": "Melonpulta congelada",
+      "french": "Courge",
+      "german": "Wintermelone",
+      "italian": "Cocomero invernale",
+      "japanese": "ウィンターメロン",
+      "korean": null,
+      "russian": "Ледяная арбузопульта",
+      "simplified_chinese": "冰西瓜投手"
+    }
+  }
+}

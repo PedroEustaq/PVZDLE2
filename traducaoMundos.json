@@ -1,0 +1,167 @@
+{
+  "Ancient Egypt": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Ancient_Egypt",
+    "nomes": {
+      "english": "Ancient Egypt",
+      "brazilian_portuguese": "Egito Antigo",
+      "spanish": "Antiguo Egipto",
+      "french": "Égypte antique",
+      "german": "Altes Ägypten",
+      "italian": "Antico Egitto",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "神秘埃及"
+    }
+  },
+  "Pirate Seas": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Pirate_Seas",
+    "nomes": {
+      "english": "Pirate Seas",
+      "brazilian_portuguese": "Mar dos Piratas",
+      "spanish": "Mares piratas",
+      "french": "Mers pirates",
+      "german": "Die Piratensee",
+      "italian": "Mari dei pirati",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "海盗港湾"
+    }
+  },
+  "Wild West": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Wild_West",
+    "nomes": {
+      "english": "Wild West",
+      "brazilian_portuguese": "Velho Oeste",
+      "spanish": "Salvaje Oeste",
+      "french": "Far West",
+      "german": "Wilder Westen",
+      "italian": "Selvaggio west",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "狂野西部"
+    }
+  },
+  "Frostbite Caves": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Frostbite_Caves",
+    "nomes": {
+      "english": "Frostbite Caves",
+      "brazilian_portuguese": "Cavernas da Geladura",
+      "spanish": "Cuevas congeladas",
+      "french": "Grottes glaciaires",
+      "german": "Frostbeulen-Höhlen",
+      "italian": "Grotte congelate",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "冰河世界"
+    }
+  },
+  "Lost City": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Lost_City",
+    "nomes": {
+      "english": "Lost City",
+      "brazilian_portuguese": "Cidade Perdida",
+      "spanish": "Ciudad perdida",
+      "french": "Cité perdue",
+      "german": "Verlorene Stadt",
+      "italian": "Città perduta",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "失落之城"
+    }
+  },
+  "Far Future": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Far_Future",
+    "nomes": {
+      "english": "Far Future",
+      "brazilian_portuguese": "Futuro Distante",
+      "spanish": "Futuro lejano",
+      "french": "Futur éloigné",
+      "german": "Die ferne Zukunft",
+      "italian": "Futuro lontano",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "未来世界"
+    }
+  },
+  "Dark Ages": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Dark_Ages",
+    "nomes": {
+      "english": "Dark Ages",
+      "brazilian_portuguese": "Idade das Trevas",
+      "spanish": "Edad Oscura",
+      "french": "L'Âge des ténèbres",
+      "german": "Mittelalter",
+      "italian": "Secoli bui",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "黑暗时代"
+    }
+  },
+  "Neon Mixtape Tour": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Neon_Mixtape_Tour",
+    "nomes": {
+      "english": "Neon Mixtape Tour",
+      "brazilian_portuguese": "Turnê Idade da Juba",
+      "spanish": "Vueltacasete de neón",
+      "french": "Tournée Fluotonik",
+      "german": "Neon-Mixtape-Tour",
+      "italian": "Neon Discomix Tour",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "摇滚年代"
+    }
+  },
+  "Jurassic Marsh": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Jurassic_Marsh",
+    "nomes": {
+      "english": "Jurassic Marsh",
+      "brazilian_portuguese": "Pântano Jurássico",
+      "spanish": "Pantano del Jurásico",
+      "french": "Jurassic Mare",
+      "german": "Jurassisches Moor",
+      "italian": "Pantano giurassico",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "恐龙危机"
+    }
+  },
+  "Big Wave Beach": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Big_Wave_Beach",
+    "nomes": {
+      "english": "Big Wave Beach",
+      "brazilian_portuguese": "Praia da Boa Onda",
+      "spanish": "Playa de la gran ola",
+      "french": "Plage des Déferlantes",
+      "german": "Riesenwellen-Strand",
+      "italian": "Grande orda sulla spiaggia",
+      "japanese": null,
+      "korean": null,
+      "russian": "Пляж",
+      "simplified_chinese": "巨浪沙滩"
+    }
+  },
+  "Modern Day": {
+    "url": "https://plantsvszombies.fandom.com/wiki/Modern_Day",
+    "nomes": {
+      "english": "Modern Day",
+      "brazilian_portuguese": "Vida Moderna",
+      "spanish": "Tiempos modernos",
+      "french": "Temps modernes",
+      "german": "Moderne",
+      "italian": "Tempi moderni",
+      "japanese": null,
+      "korean": null,
+      "russian": null,
+      "simplified_chinese": "摩登世界"
+    }
+  }
+}
