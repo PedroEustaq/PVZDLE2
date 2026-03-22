@@ -4,34 +4,130 @@ import { mints } from "./infoMentas.js";
 const plantInput = document.getElementById("plantInput");
 const suggestions = document.getElementById("suggestions");
 const guessRows = document.getElementById("guessRows");
+const languageToggle = document.getElementById("languageToggle");
+const languageMenu = document.getElementById("languageMenu");
+const currentLanguageIcon = document.getElementById("currentLanguageIcon");
+const guessButton = document.getElementById("guessButton");
+const guessForm = document.getElementById("guessForm");
+const guessHeaderCells = document.querySelectorAll(".guess-header .guess-cell");
+const languageOptions = document.querySelectorAll(".language-option");
 const nomesDasPlantas = Object.keys(plants);
 const plantaSecreta = nomesDasPlantas[Math.floor(Math.random() * nomesDasPlantas.length)];
+const translationData = await fetch("./traducao.json").then((response) => response.json());
+const LANGUAGE_STORAGE_KEY = "pvzdle-language";
 
+const supportedLanguages = {
+    english: {
+        label: "English",
+        htmlLang: "en",
+        flag: "svgsBandeiras/twemoji_flag-united-states.svg",
+        placeholder: "Ex: Peashooter",
+        button: "Guess",
+        headers: ["Plant", "Price", "Range", "Recharge", "Family", "World", "Damage"]
+    },
+    brazilian_portuguese: {
+        label: "Português do Brasil",
+        htmlLang: "pt-BR",
+        flag: "svgsBandeiras/twemoji_flag-brazil.svg",
+        placeholder: "Ex: Disparervilha",
+        button: "Tentar",
+        headers: ["Planta", "Preço", "Alcance", "Recarga", "Família", "Mundo", "Dano"]
+    },
+    spanish: {
+        label: "Español",
+        htmlLang: "es",
+        flag: "svgsBandeiras/twemoji_flag-spain.svg",
+        placeholder: "Ej: Lanzaguisantes",
+        button: "Intentar",
+        headers: ["Planta", "Costo", "Alcance", "Recarga", "Familia", "Mundo", "Daño"]
+    },
+    french: {
+        label: "Français",
+        htmlLang: "fr",
+        flag: "svgsBandeiras/twemoji_flag-france.svg",
+        placeholder: "Ex : Pisto-pois",
+        button: "Essayer",
+        headers: ["Plante", "Coût", "Portée", "Recharge", "Famille", "Monde", "Dégâts"]
+    },
+    german: {
+        label: "Deutsch",
+        htmlLang: "de",
+        flag: "svgsBandeiras/twemoji_flag-germany.svg",
+        placeholder: "Bsp.: Erbsenkanone",
+        button: "Raten",
+        headers: ["Pflanze", "Preis", "Reichweite", "Aufladung", "Familie", "Welt", "Schaden"]
+    },
+    italian: {
+        label: "Italiano",
+        htmlLang: "it",
+        flag: "svgsBandeiras/twemoji_flag-italy.svg",
+        placeholder: "Es: Sparasemi",
+        button: "Prova",
+        headers: ["Pianta", "Costo", "Portata", "Ricarica", "Famiglia", "Mondo", "Danno"]
+    },
+    japanese: {
+        label: "日本語",
+        htmlLang: "ja",
+        flag: "svgsBandeiras/twemoji_flag-japan.svg",
+        placeholder: "例: ピーシューター",
+        button: "決定",
+        headers: ["植物", "コスト", "範囲", "再使用", "ファミリー", "ワールド", "ダメージ"]
+    }
+};
 
-console.log(plants)
-console.log("Planta secreta:", plantaSecreta);
-/*
-const plants = [
-    { name: "Peashooter", world: "Planta basica" },
-    { name: "Sunflower", world: "Planta basica" },
-    { name: "Wall-nut", world: "Planta defensiva" },
-    { name: "Cherry Bomb", world: "Explosiva" },
-    { name: "Snow Pea", world: "Gelo" },
-    { name: "Repeater", world: "Ataque rapido" },
-    { name: "Cabbage-pult", world: "Telhado" },
-    { name: "Bonk Choy", world: "Ancient Egypt" }
-];
-*/
+let currentLanguage = "english";
+
+function getSavedLanguage() {
+    try {
+        const savedLanguage = localStorage.getItem(LANGUAGE_STORAGE_KEY);
+        return supportedLanguages[savedLanguage] ? savedLanguage : "english";
+    } catch {
+        return "english";
+    }
+}
+
+function getTranslationEntry(englishName) {
+    return translationData[englishName] ?? null;
+}
+
+function getLocalizedPlantName(englishName) {
+    const translationEntry = getTranslationEntry(englishName);
+    const localizedName = translationEntry?.nomes?.[currentLanguage];
+    return localizedName || englishName;
+}
+
+function getEnglishPlantName(searchValue) {
+    const normalizedSearch = searchValue.trim().toLowerCase();
+
+    if (!normalizedSearch) {
+        return null;
+    }
+
+    for (let i = 0; i < nomesDasPlantas.length; i++) {
+        const englishName = nomesDasPlantas[i];
+        const localizedName = getLocalizedPlantName(englishName).toLowerCase();
+
+        if (localizedName === normalizedSearch || englishName.toLowerCase() === normalizedSearch) {
+            return englishName;
+        }
+    }
+
+    return null;
+}
+
 function renderizarSugestoes(list) {
     suggestions.innerHTML = list.map((plant) => `
         <button type="button" class="packet-suggestion" data-name="${plant.nome}">
-                <img src="${plant.dados.imagem}" alt="">
+            <img src="${plant.dados.imagem}" alt="${plant.nomeLocalizado}">
         </button>
     `).join("");
 
-    suggestions.classList.add("is-open");
+    if (list.length > 0) {
+        suggestions.classList.add("is-open");
+    } else {
+        closeSuggestions();
+    }
 }
-
 
 function filterPlants(value) {
     const textoDigitado = value.trim().toLowerCase();
@@ -40,10 +136,12 @@ function filterPlants(value) {
     for (let i = 0; i < nomesDasPlantas.length; i++) {
         const nomeDaPlanta = nomesDasPlantas[i];
         const dadosDaPlanta = plants[nomeDaPlanta];
+        const nomeLocalizado = getLocalizedPlantName(nomeDaPlanta);
 
-        if (nomeDaPlanta.toLowerCase().includes(textoDigitado)) {
+        if (nomeDaPlanta.toLowerCase().includes(textoDigitado) || nomeLocalizado.toLowerCase().includes(textoDigitado)) {
             plantasFiltradas.push({
                 nome: nomeDaPlanta,
+                nomeLocalizado,
                 dados: dadosDaPlanta
             });
         }
@@ -52,10 +150,51 @@ function filterPlants(value) {
     renderizarSugestoes(plantasFiltradas);
 }
 
-
-
 function closeSuggestions() {
     suggestions.classList.remove("is-open");
+}
+
+function openLanguageMenu() {
+    languageMenu.classList.add("is-open");
+    languageToggle.setAttribute("aria-expanded", "true");
+}
+
+function closeLanguageMenu() {
+    languageMenu.classList.remove("is-open");
+    languageToggle.setAttribute("aria-expanded", "false");
+}
+
+function applyLanguage(languageKey) {
+    const languageConfig = supportedLanguages[languageKey];
+
+    if (!languageConfig) {
+        return;
+    }
+
+    currentLanguage = languageKey;
+
+    try {
+        localStorage.setItem(LANGUAGE_STORAGE_KEY, languageKey);
+    } catch {
+        // Ignore storage failures and keep the in-memory selection.
+    }
+
+    document.documentElement.lang = languageConfig.htmlLang;
+    plantInput.placeholder = languageConfig.placeholder;
+    guessButton.textContent = languageConfig.button;
+    currentLanguageIcon.src = languageConfig.flag;
+    currentLanguageIcon.alt = languageConfig.label;
+
+    guessHeaderCells.forEach((cell, index) => {
+        cell.textContent = languageConfig.headers[index];
+    });
+
+    languageOptions.forEach((option) => {
+        option.classList.toggle("is-active", option.dataset.language === languageKey);
+    });
+
+    plantInput.value = "";
+    closeSuggestions();
 }
 
 function pegarImagemDoMundo(nomeDoMundo) {
@@ -150,9 +289,29 @@ function pegarClasseDeSeta(valorDaTentativa, valorDaSecreta) {
     return "";
 }
 
-// Quando o usuario clicar no input digitar e começar a digitar
 plantInput.addEventListener("input", () => {
     filterPlants(plantInput.value);
+});
+
+languageToggle.addEventListener("click", () => {
+    const isOpen = languageMenu.classList.contains("is-open");
+
+    if (isOpen) {
+        closeLanguageMenu();
+    } else {
+        openLanguageMenu();
+    }
+});
+
+languageMenu.addEventListener("click", (event) => {
+    const option = event.target.closest(".language-option[data-language]");
+
+    if (!option) {
+        return;
+    }
+
+    applyLanguage(option.dataset.language);
+    closeLanguageMenu();
 });
 
 suggestions.addEventListener("click", (event) => {
@@ -164,25 +323,36 @@ suggestions.addEventListener("click", (event) => {
 
     const nomeDaPlanta = button.dataset.name;
 
-    plantInput.value = nomeDaPlanta;
+    plantInput.value = getLocalizedPlantName(nomeDaPlanta);
     closeSuggestions();
     registrarTentativa(nomeDaPlanta);
 });
 
-
-
-
-
-//Clicar fora some as sugestões
 document.addEventListener("click", (event) => {
     const clickedInsideInput = event.target.closest(".input-stack");
+    const clickedInsideLanguageMenu = event.target.closest(".MudarIdioma");
 
     if (!clickedInsideInput) {
         closeSuggestions();
     }
+
+    if (!clickedInsideLanguageMenu) {
+        closeLanguageMenu();
+    }
 });
 
+guessForm.addEventListener("submit", (event) => {
+    event.preventDefault();
 
+    const englishPlantName = getEnglishPlantName(plantInput.value);
+
+    if (!englishPlantName) {
+        return;
+    }
+
+    closeSuggestions();
+    registrarTentativa(englishPlantName);
+});
 
 function registrarTentativa(nomeDaPlanta) {
     const dadosDaPlanta = plants[nomeDaPlanta];
@@ -190,6 +360,7 @@ function registrarTentativa(nomeDaPlanta) {
     const imagemDoMundo = pegarImagemDoMundo(dadosDaPlanta.mundo);
     const imagemDaMenta = pegarImagemDaMenta(dadosDaPlanta.familiaMenta);
     const imagemDoAlcance = pegarImagemDoAlcance(dadosDaPlanta.alcance);
+    const nomeLocalizado = getLocalizedPlantName(nomeDaPlanta);
 
     const classeNome = nomeDaPlanta === plantaSecreta ? "is-match" : "is-miss";
     const classePreco = dadosDaPlanta.precoEmSol === dadosDaPlantaSecreta.precoEmSol ? "is-match" : "is-miss";
@@ -209,19 +380,17 @@ function registrarTentativa(nomeDaPlanta) {
     const novaLinha = document.createElement("div");
     novaLinha.classList.add("guess-row");
 
-
-    
     novaLinha.innerHTML = `
-        <div class="name-cell ${classeNome}"><img src="${dadosDaPlanta.perfil}" alt="${nomeDaPlanta}"></div>
+        <div class="name-cell ${classeNome}"><img src="${dadosDaPlanta.perfil}" alt="${nomeLocalizado}" title="${nomeLocalizado}"></div>
         <div class="stat-cell ${classePreco} ${classeSetaPreco}"><span class="cell-value">${dadosDaPlanta.precoEmSol}</span></div>
         <div class="stat-cell range-cell ${classeAlcance}">
             ${imagemDoAlcance ? `<img src="${imagemDoAlcance}" alt="${dadosDaPlanta.alcance}" title="${dadosDaPlanta.alcance}">` : ""}
-            <span>${dadosDaPlanta.alcance}</span>
+           
         </div>
         <div class="stat-cell ${classeRecharge} ${classeSetaRecharge}"><span class="cell-value">${dadosDaPlanta.recharge}</span></div>
         <div class="stat-cell ${classeFamilia}">
             ${imagemDaMenta ? `<img src="${imagemDaMenta}" alt="${dadosDaPlanta.familiaMenta}">` : ""}
-            <span>${dadosDaPlanta.familiaMenta}</span>
+        
         </div>
         <div class="stat-cell world-cell ${classeMundo}">
             ${imagemDoMundo ? `<img src="${imagemDoMundo}" alt="${dadosDaPlanta.mundo}">` : ""}
@@ -230,5 +399,7 @@ function registrarTentativa(nomeDaPlanta) {
     `;
 
     guessRows.prepend(novaLinha);
-    plantInput.value = ""
+    plantInput.value = "";
 }
+
+applyLanguage(getSavedLanguage());
