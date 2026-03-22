@@ -515,6 +515,39 @@ body::before {
     height: 65px;
     width: 65px;
     border-radius: 10px;
+    position: relative;
+}
+
+.name-cell[data-plant-name],
+.world-cell[data-world-name],
+.stat-cell[data-mint-name] {
+    cursor: pointer;
+}
+
+.table-tooltip {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 120;
+    max-width: 220px;
+    padding: 10px 14px;
+    border: 1px solid rgba(255, 224, 135, 0.34);
+    border-radius: 14px;
+    background: rgba(34, 24, 3, 0.96);
+    color: var(--text-main);
+    font-size: 0.92rem;
+    line-height: 1.2;
+    box-shadow: var(--shadow-md);
+    pointer-events: none;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 0.14s ease, transform 0.14s ease;
+    white-space: nowrap;
+}
+
+.table-tooltip.is-visible {
+    opacity: 1;
+    transform: translateY(0);
 }
 .guess-cell {
     padding: 0px;

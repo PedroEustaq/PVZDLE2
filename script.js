@@ -1,5 +1,6 @@
 import { plants } from "./infoPlantas.js";
 import { mints } from "./infoMentas.js";
+import { infoMentasDubladas } from "./infoMentasDubladas.js";
 
 const plantInput = document.getElementById("plantInput");
 const suggestions = document.getElementById("suggestions");
@@ -14,6 +15,7 @@ const languageOptions = document.querySelectorAll(".language-option");
 const nomesDasPlantas = Object.keys(plants);
 const plantaSecreta = nomesDasPlantas[Math.floor(Math.random() * nomesDasPlantas.length)];
 const translationData = await fetch("./traducao.json").then((response) => response.json());
+const worldTranslationData = await fetch("./traducaoMundos.json").then((response) => response.json());
 const LANGUAGE_STORAGE_KEY = "pvzdle-language";
 
 const supportedLanguages = {
@@ -76,6 +78,158 @@ const supportedLanguages = {
 };
 
 let currentLanguage = "english";
+const extraWorldTranslations = {
+    "Player's House": {
+        english: "Player's House",
+        brazilian_portuguese: "Casa do Jogador",
+        spanish: "Casa del jugador",
+        french: "Maison du joueur",
+        german: "Haus des Spielers",
+        italian: "Casa del giocatore",
+        japanese: "Player's House"
+    },
+    Tutorial: {
+        english: "Tutorial",
+        brazilian_portuguese: "Tutorial",
+        spanish: "Tutorial",
+        french: "Tutoriel",
+        german: "Tutorial",
+        italian: "Tutoriale",
+        japanese: "Tutorial"
+    }
+};
+const mintTranslations = {
+    "Ail-mint": {
+        english: "Ail-mint",
+        brazilian_portuguese: "Alho-menta",
+        spanish: "Ajo-menta",
+        french: "Ail-menthe",
+        german: "Knoblauch-Mint",
+        italian: "Aglio-menta",
+        japanese: "ガーリックミント"
+    },
+    "Appease-mint": {
+        english: "Appease-mint",
+        brazilian_portuguese: "Apazigua-menta",
+        spanish: "Apacigua-menta",
+        french: "Apaise-menthe",
+        german: "Besänftigungs-Mint",
+        italian: "Calma-menta",
+        japanese: "アピーズミント"
+    },
+    "Arma-mint": {
+        english: "Arma-mint",
+        brazilian_portuguese: "Arma-menta",
+        spanish: "Arma-menta",
+        french: "Arma-menthe",
+        german: "Waffen-Mint",
+        italian: "Arma-menta",
+        japanese: "アルマミント"
+    },
+    "Bombard-mint": {
+        english: "Bombard-mint",
+        brazilian_portuguese: "Bombardeio-menta",
+        spanish: "Bombardeo-menta",
+        french: "Bombarde-menthe",
+        german: "Bombardierungs-Mint",
+        italian: "Bombarda-menta",
+        japanese: "ボンバードミント"
+    },
+    "Conceal-mint": {
+        english: "Conceal-mint",
+        brazilian_portuguese: "Oculta-menta",
+        spanish: "Oculta-menta",
+        french: "Dissimule-menthe",
+        german: "Versteck-Mint",
+        italian: "Occulta-menta",
+        japanese: "コンシールミント"
+    },
+    "Contain-mint": {
+        english: "Contain-mint",
+        brazilian_portuguese: "Contem-menta",
+        spanish: "Conten-menta",
+        french: "Contient-menthe",
+        german: "Eindämmungs-Mint",
+        italian: "Contieni-menta",
+        japanese: "コンテインミント"
+    },
+    "Enchant-mint": {
+        english: "Enchant-mint",
+        brazilian_portuguese: "Encanta-menta",
+        spanish: "Encanta-menta",
+        french: "Enchante-menthe",
+        german: "Verzauberungs-Mint",
+        italian: "Incanta-menta",
+        japanese: "エンチャントミント"
+    },
+    "Enforce-mint": {
+        english: "Enforce-mint",
+        brazilian_portuguese: "Impulsiona-menta",
+        spanish: "Refuerza-menta",
+        french: "Renforce-menthe",
+        german: "Verstärkungs-Mint",
+        italian: "Rinforza-menta",
+        japanese: "エンフォースミント"
+    },
+    "Enlighten-mint": {
+        english: "Enlighten-mint",
+        brazilian_portuguese: "Ilumina-menta",
+        spanish: "Ilumina-menta",
+        french: "Illumine-menthe",
+        german: "Erleuchtungs-Mint",
+        italian: "Illumina-menta",
+        japanese: "エンライトミント"
+    },
+    "Fila-mint": {
+        english: "Fila-mint",
+        brazilian_portuguese: "Dispara-menta",
+        spanish: "Fila-menta",
+        french: "Fila-menthe",
+        german: "Reihen-Mint",
+        italian: "Fila-menta",
+        japanese: "フィラミント"
+    },
+    "Pepper-mint": {
+        english: "Pepper-mint",
+        brazilian_portuguese: "Pimenta-menta",
+        spanish: "Pimienta-menta",
+        french: "Piment-menthe",
+        german: "Pfeffer-Mint",
+        italian: "Pepe-menta",
+        japanese: "ペッパーミント"
+    },
+    "Reinforce-mint": {
+        english: "Reinforce-mint",
+        brazilian_portuguese: "Reforca-menta",
+        spanish: "Refuerza-menta",
+        french: "Renfort-menthe",
+        german: "Verteidigungs-Mint",
+        italian: "Rinforza-menta",
+        japanese: "リーインフォースミント"
+    },
+    "Spear-mint": {
+        english: "Spear-mint",
+        brazilian_portuguese: "Lanca-menta",
+        spanish: "Lanza-menta",
+        french: "Lance-menthe",
+        german: "Speer-Mint",
+        italian: "Lancia-menta",
+        japanese: "スピアミント"
+    },
+    "Winter-mint": {
+        english: "Winter-mint",
+        brazilian_portuguese: "Inverno-menta",
+        spanish: "Invierno-menta",
+        french: "Hiver-menthe",
+        german: "Winter-Mint",
+        italian: "Inverno-menta",
+        japanese: "ウィンターミント"
+    }
+};
+const tableTooltip = document.createElement("div");
+tableTooltip.className = "table-tooltip";
+document.body.appendChild(tableTooltip);
+let activeTooltipTarget = null;
 
 function getSavedLanguage() {
     try {
@@ -94,6 +248,76 @@ function getLocalizedPlantName(englishName) {
     const translationEntry = getTranslationEntry(englishName);
     const localizedName = translationEntry?.nomes?.[currentLanguage];
     return localizedName || englishName;
+}
+
+function getLocalizedWorldName(worldName) {
+    if (!worldName) {
+        return "";
+    }
+
+    const translationEntry = worldTranslationData[worldName];
+
+    if (translationEntry?.nomes?.[currentLanguage]) {
+        return translationEntry.nomes[currentLanguage];
+    }
+
+    return extraWorldTranslations[worldName]?.[currentLanguage] || worldName;
+}
+
+function getLocalizedMintName(mintName) {
+    if (!mintName) {
+        return "";
+    }
+
+    return infoMentasDubladas[mintName]?.nomes?.[currentLanguage] || mintName;
+}
+
+function getTooltipText(target) {
+    if (target.dataset.plantName) {
+        return getLocalizedPlantName(target.dataset.plantName);
+    }
+
+    if (target.dataset.worldName) {
+        return getLocalizedWorldName(target.dataset.worldName);
+    }
+
+    if (target.dataset.mintName) {
+        return getLocalizedMintName(target.dataset.mintName);
+    }
+
+    return "";
+}
+
+function positionTooltip(target) {
+    const rect = target.getBoundingClientRect();
+    const tooltipRect = tableTooltip.getBoundingClientRect();
+    const top = window.scrollY + rect.top - tooltipRect.height - 10;
+    const left = window.scrollX + rect.left + (rect.width / 2) - (tooltipRect.width / 2);
+    const maxLeft = window.scrollX + document.documentElement.clientWidth - tooltipRect.width - 8;
+    const safeLeft = Math.max(window.scrollX + 8, Math.min(left, maxLeft));
+    const safeTop = top < window.scrollY + 8 ? window.scrollY + rect.bottom + 10 : top;
+
+    tableTooltip.style.top = `${safeTop}px`;
+    tableTooltip.style.left = `${safeLeft}px`;
+}
+
+function showTooltip(target) {
+    const tooltipText = getTooltipText(target);
+
+    if (!tooltipText) {
+        hideTooltip();
+        return;
+    }
+
+    activeTooltipTarget = target;
+    tableTooltip.textContent = tooltipText;
+    tableTooltip.classList.add("is-visible");
+    positionTooltip(target);
+}
+
+function hideTooltip() {
+    activeTooltipTarget = null;
+    tableTooltip.classList.remove("is-visible");
 }
 
 function getEnglishPlantName(searchValue) {
@@ -192,6 +416,10 @@ function applyLanguage(languageKey) {
     languageOptions.forEach((option) => {
         option.classList.toggle("is-active", option.dataset.language === languageKey);
     });
+
+    if (activeTooltipTarget) {
+        showTooltip(activeTooltipTarget);
+    }
 
     plantInput.value = "";
     closeSuggestions();
@@ -328,6 +556,51 @@ suggestions.addEventListener("click", (event) => {
     registrarTentativa(nomeDaPlanta);
 });
 
+guessRows.addEventListener("mouseover", (event) => {
+    const tooltipTarget = event.target.closest("[data-plant-name], [data-world-name], [data-mint-name]");
+
+    if (!tooltipTarget || !guessRows.contains(tooltipTarget)) {
+        return;
+    }
+
+    showTooltip(tooltipTarget);
+});
+
+guessRows.addEventListener("mouseout", (event) => {
+    const tooltipTarget = event.target.closest("[data-plant-name], [data-world-name], [data-mint-name]");
+    const relatedTarget = event.relatedTarget?.closest?.("[data-plant-name], [data-world-name], [data-mint-name]") || null;
+
+    if (!tooltipTarget || tooltipTarget === relatedTarget) {
+        return;
+    }
+
+    hideTooltip();
+});
+
+guessRows.addEventListener("focusin", (event) => {
+    const tooltipTarget = event.target.closest("[data-plant-name], [data-world-name], [data-mint-name]");
+
+    if (tooltipTarget) {
+        showTooltip(tooltipTarget);
+    }
+});
+
+guessRows.addEventListener("focusout", () => {
+    hideTooltip();
+});
+
+window.addEventListener("scroll", () => {
+    if (activeTooltipTarget) {
+        positionTooltip(activeTooltipTarget);
+    }
+}, { passive: true });
+
+window.addEventListener("resize", () => {
+    if (activeTooltipTarget) {
+        positionTooltip(activeTooltipTarget);
+    }
+});
+
 document.addEventListener("click", (event) => {
     const clickedInsideInput = event.target.closest(".input-stack");
     const clickedInsideLanguageMenu = event.target.closest(".MudarIdioma");
@@ -381,19 +654,19 @@ function registrarTentativa(nomeDaPlanta) {
     novaLinha.classList.add("guess-row");
 
     novaLinha.innerHTML = `
-        <div class="name-cell ${classeNome}"><img src="${dadosDaPlanta.perfil}" alt="${nomeLocalizado}" title="${nomeLocalizado}"></div>
+        <div class="name-cell ${classeNome}" data-plant-name="${nomeDaPlanta}" tabindex="0"><img src="${dadosDaPlanta.perfil}" alt="${nomeLocalizado}"></div>
         <div class="stat-cell ${classePreco} ${classeSetaPreco}"><span class="cell-value">${dadosDaPlanta.precoEmSol}</span></div>
         <div class="stat-cell range-cell ${classeAlcance}">
             ${imagemDoAlcance ? `<img src="${imagemDoAlcance}" alt="${dadosDaPlanta.alcance}" title="${dadosDaPlanta.alcance}">` : ""}
            
         </div>
         <div class="stat-cell ${classeRecharge} ${classeSetaRecharge}"><span class="cell-value">${dadosDaPlanta.recharge}</span></div>
-        <div class="stat-cell ${classeFamilia}">
-            ${imagemDaMenta ? `<img src="${imagemDaMenta}" alt="${dadosDaPlanta.familiaMenta}">` : ""}
+        <div class="stat-cell ${classeFamilia}"${dadosDaPlanta.familiaMenta ? ` data-mint-name="${dadosDaPlanta.familiaMenta}" tabindex="0"` : ""}>
+            ${imagemDaMenta ? `<img src="${imagemDaMenta}" alt="${getLocalizedMintName(dadosDaPlanta.familiaMenta)}">` : ""}
         
         </div>
-        <div class="stat-cell world-cell ${classeMundo}">
-            ${imagemDoMundo ? `<img src="${imagemDoMundo}" alt="${dadosDaPlanta.mundo}">` : ""}
+        <div class="stat-cell world-cell ${classeMundo}" data-world-name="${dadosDaPlanta.mundo}" tabindex="0">
+            ${imagemDoMundo ? `<img src="${imagemDoMundo}" alt="${getLocalizedWorldName(dadosDaPlanta.mundo)}">` : ""}
         </div>
         <div class="stat-cell ${classeDano} ${classeSetaDano}"><span class="cell-value">${dadosDaPlanta.dano}</span></div>
     `;
