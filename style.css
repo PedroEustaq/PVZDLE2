@@ -24,6 +24,13 @@
     --radius-md: 16px;
     --table-columns: minmax(240px, 1.7fr) repeat(6, minmax(120px, 0.9fr));
 }
+@font-face {
+  font-family: "CafeteriaBold";
+  src: url("./Cafeteria-Bold.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
 
 * {
     box-sizing: border-box;
@@ -39,12 +46,8 @@ body {
     margin: 0;
     min-height: 100vh;
     color: var(--text-main);
-    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
-    background:
-        linear-gradient(180deg, rgba(7, 17, 10, 0.12), rgba(6, 12, 8, 0.84)),
-        radial-gradient(circle at top, rgba(255, 214, 102, 0.22), transparent 28%),
-        radial-gradient(circle at 20% 10%, rgba(132, 196, 93, 0.12), transparent 24%),
-        url("wp13729220.jpg") center/cover fixed;
+    font-family: "CafeteriaBold", sans-serif;
+    background: url("wp13729220.jpg") center/cover fixed;
 }
 
 body::before {
@@ -110,7 +113,7 @@ body::before {
 .hero-card h1,
 .table-headline h2 {
     margin: 0;
-    font-family: "Georgia", "Trebuchet MS", serif;
+    font-family: "CafeteriaBold", sans-serif;
     letter-spacing: 0.02em;
 }
 
@@ -578,6 +581,18 @@ body::before {
 .world-cell img{
     height: 190px;
 }
+
+.range-cell {
+    flex-direction: column;
+    gap: 8px;
+}
+
+.range-cell img {
+    width: 72px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
 .world-chip {
     display: flex;
     flex-direction: column;

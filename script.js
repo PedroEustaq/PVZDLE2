@@ -120,6 +120,26 @@ function pegarImagemDaMenta(nomeDaMenta) {
     return null;
 }
 
+function pegarImagemDoAlcance(alcance) {
+    if (alcance === "1x1") {
+        return "Range/Single.png";
+    } else if (alcance === "1x3") {
+        return "Range/1x3.png";
+    } else if (alcance === "3x3") {
+        return "Range/3x3.png";
+    } else if (alcance === "Full Board") {
+        return "Range/FullBoard.png";
+    } else if (alcance === "Full Line") {
+        return "Range/FullLine.png";
+    } else if (alcance === "Medium") {
+        return "Range/Medium.png";
+    } else if (alcance === "No Range") {
+        return "Range/NoRange.png";
+    }
+
+    return null;
+}
+
 function pegarClasseDeSeta(valorDaTentativa, valorDaSecreta) {
     if (valorDaTentativa < valorDaSecreta) {
         return "arrow-up";
@@ -169,6 +189,7 @@ function registrarTentativa(nomeDaPlanta) {
     const dadosDaPlantaSecreta = plants[plantaSecreta];
     const imagemDoMundo = pegarImagemDoMundo(dadosDaPlanta.mundo);
     const imagemDaMenta = pegarImagemDaMenta(dadosDaPlanta.familiaMenta);
+    const imagemDoAlcance = pegarImagemDoAlcance(dadosDaPlanta.alcance);
 
     const classeNome = nomeDaPlanta === plantaSecreta ? "is-match" : "is-miss";
     const classePreco = dadosDaPlanta.precoEmSol === dadosDaPlantaSecreta.precoEmSol ? "is-match" : "is-miss";
@@ -191,9 +212,12 @@ function registrarTentativa(nomeDaPlanta) {
 
     
     novaLinha.innerHTML = `
-        <div class="name-cell ${classeNome}">${nomeDaPlanta} <img src="${dadosDaPlanta.perfil}" alt="${nomeDaPlanta}"></div>
+        <div class="name-cell ${classeNome}"><img src="${dadosDaPlanta.perfil}" alt="${nomeDaPlanta}"></div>
         <div class="stat-cell ${classePreco} ${classeSetaPreco}"><span class="cell-value">${dadosDaPlanta.precoEmSol}</span></div>
-        <div class="stat-cell ${classeAlcance}">${dadosDaPlanta.alcance}</div>
+        <div class="stat-cell range-cell ${classeAlcance}">
+            ${imagemDoAlcance ? `<img src="${imagemDoAlcance}" alt="${dadosDaPlanta.alcance}" title="${dadosDaPlanta.alcance}">` : ""}
+            <span>${dadosDaPlanta.alcance}</span>
+        </div>
         <div class="stat-cell ${classeRecharge} ${classeSetaRecharge}"><span class="cell-value">${dadosDaPlanta.recharge}</span></div>
         <div class="stat-cell ${classeFamilia}">
             ${imagemDaMenta ? `<img src="${imagemDaMenta}" alt="${dadosDaPlanta.familiaMenta}">` : ""}
