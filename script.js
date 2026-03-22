@@ -120,6 +120,16 @@ function pegarImagemDaMenta(nomeDaMenta) {
     return null;
 }
 
+function pegarClasseDeSeta(valorDaTentativa, valorDaSecreta) {
+    if (valorDaTentativa < valorDaSecreta) {
+        return "arrow-up";
+    } else if (valorDaTentativa > valorDaSecreta) {
+        return "arrow-down";
+    }
+
+    return "";
+}
+
 // Quando o usuario clicar no input digitar e começar a digitar
 plantInput.addEventListener("input", () => {
     filterPlants(plantInput.value);
@@ -167,6 +177,9 @@ function registrarTentativa(nomeDaPlanta) {
     const classeFamilia = dadosDaPlanta.familiaMenta === dadosDaPlantaSecreta.familiaMenta ? "is-match" : "is-miss";
     const classeMundo = dadosDaPlanta.mundo === dadosDaPlantaSecreta.mundo ? "is-match" : "is-miss";
     const classeDano = dadosDaPlanta.dano === dadosDaPlantaSecreta.dano ? "is-match" : "is-miss";
+    const classeSetaPreco = classePreco === "is-miss" ? pegarClasseDeSeta(dadosDaPlanta.precoEmSol, dadosDaPlantaSecreta.precoEmSol) : "";
+    const classeSetaRecharge = classeRecharge === "is-miss" ? pegarClasseDeSeta(dadosDaPlanta.recharge, dadosDaPlantaSecreta.recharge) : "";
+    const classeSetaDano = classeDano === "is-miss" ? pegarClasseDeSeta(dadosDaPlanta.dano, dadosDaPlantaSecreta.dano) : "";
 
     if (guessRows.querySelector(".empty-row")) {
         guessRows.innerHTML = "";
@@ -179,9 +192,9 @@ function registrarTentativa(nomeDaPlanta) {
     
     novaLinha.innerHTML = `
         <div class="name-cell ${classeNome}">${nomeDaPlanta} <img src="${dadosDaPlanta.perfil}" alt="${nomeDaPlanta}"></div>
-        <div class="stat-cell ${classePreco}">${dadosDaPlanta.precoEmSol}</div>
+        <div class="stat-cell ${classePreco} ${classeSetaPreco}"><span class="cell-value">${dadosDaPlanta.precoEmSol}</span></div>
         <div class="stat-cell ${classeAlcance}">${dadosDaPlanta.alcance}</div>
-        <div class="stat-cell ${classeRecharge}">${dadosDaPlanta.recharge}</div>
+        <div class="stat-cell ${classeRecharge} ${classeSetaRecharge}"><span class="cell-value">${dadosDaPlanta.recharge}</span></div>
         <div class="stat-cell ${classeFamilia}">
             ${imagemDaMenta ? `<img src="${imagemDaMenta}" alt="${dadosDaPlanta.familiaMenta}">` : ""}
             <span>${dadosDaPlanta.familiaMenta}</span>
@@ -189,7 +202,7 @@ function registrarTentativa(nomeDaPlanta) {
         <div class="stat-cell world-cell ${classeMundo}">
             ${imagemDoMundo ? `<img src="${imagemDoMundo}" alt="${dadosDaPlanta.mundo}">` : ""}
         </div>
-        <div class="stat-cell ${classeDano}">${dadosDaPlanta.dano}</div>
+        <div class="stat-cell ${classeDano} ${classeSetaDano}"><span class="cell-value">${dadosDaPlanta.dano}</span></div>
     `;
 
     guessRows.prepend(novaLinha);

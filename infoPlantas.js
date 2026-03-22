@@ -1,7 +1,7 @@
 export const plants = {
   "Peashooter": {
     "precoEmSol": 100,
-    "alcance": "Straight",
+    "alcance": "Full Line",
     "recharge": 5,
     "familiaMenta": "Appease-mint",
     "mundo": "Player's House",
@@ -11,7 +11,7 @@ export const plants = {
   },
   "Sunflower": {
     "precoEmSol": 50,
-    "alcance": null,
+    "alcance": "No Range",
     "recharge": 5,
     "familiaMenta": "Enlighten-mint",
     "mundo": "Player's House",
@@ -21,7 +21,7 @@ export const plants = {
   },
   "Wall-nut": {
     "precoEmSol": 50,
-    "alcance": null,
+    "alcance": "No Range",
     "recharge": 20,
     "familiaMenta": "Reinforce-mint",
     "mundo": "Tutorial",
@@ -31,7 +31,7 @@ export const plants = {
   },
   "Potato Mine": {
     "precoEmSol": 25,
-    "alcance": "Contact",
+    "alcance": "1x1",
     "recharge": 20,
     "familiaMenta": "Bombard-mint",
     "mundo": "Player's House",
@@ -62,7 +62,7 @@ export const plants = {
   },
   "Iceberg Lettuce": {
     "precoEmSol": 0,
-    "alcance": "On Contact",
+    "alcance": "1x1",
     "recharge": 20,
     "familiaMenta": "Winter-mint",
     "mundo": "Ancient Egypt",
@@ -92,7 +92,7 @@ export const plants = {
   },
   "Repeater": {
     "precoEmSol": 200,
-    "alcance": "Straight",
+    "alcance": "Full Line",
     "recharge": 5,
     "familiaMenta": "Appease-mint",
     "mundo": "Ancient Egypt",
@@ -102,7 +102,7 @@ export const plants = {
   },
   "Twin Sunflower": {
     "precoEmSol": 125,
-    "alcance": null,
+    "alcance": "No Range",
     "recharge": 10,
     "familiaMenta": "Enlighten-mint",
     "mundo": "Ancient Egypt",
@@ -143,7 +143,7 @@ export const plants = {
   },
   "Spring Bean": {
     "precoEmSol": 50,
-    "alcance": "Single",
+    "alcance": "1x1",
     "recharge": 20,
     "familiaMenta": "Contain-mint",
     "mundo": "Pirate Seas",
@@ -173,7 +173,7 @@ export const plants = {
   },
   "Coconut Cannon": {
     "precoEmSol": 400,
-    "alcance": "Straight",
+    "alcance": "Full Line",
     "recharge": 5,
     "familiaMenta": "Arma-mint",
     "mundo": "Pirate Seas",
@@ -205,7 +205,7 @@ export const plants = {
   },
   "Chili Bean": {
     "precoEmSol": 50,
-    "alcance": "Touch",
+    "alcance": "1x1",
     "recharge": 20,
     "familiaMenta": "Ail-mint",
     "mundo": "Wild West",
@@ -215,7 +215,7 @@ export const plants = {
   },
   "Pea Pod": {
     "precoEmSol": 125,
-    "alcance": "Straight",
+    "alcance": "Full Line",
     "recharge": 5,
     "familiaMenta": "Appease-mint",
     "mundo": "Wild West",
@@ -245,7 +245,7 @@ export const plants = {
   },
   "Tall-nut": {
     "precoEmSol": 125,
-    "alcance": null,
+    "alcance": "No Range",
     "recharge": 20,
     "familiaMenta": "Reinforce-mint",
     "mundo": "Wild West",
@@ -267,7 +267,7 @@ export const plants = {
 
   "Hot Potato": {
     "precoEmSol": 0,
-    "alcance": "Single",
+    "alcance": "1x1",
     "recharge": 10,
     "familiaMenta": "Pepper-mint",
     "mundo": "Frostbite Caves",
@@ -287,7 +287,7 @@ export const plants = {
   },
   "Chard Guard": {
     "precoEmSol": 75,
-    "alcance": null,
+    "alcance": "1x1",
     "recharge": 15,
     "familiaMenta": "Reinforce-mint",
     "mundo": "Frostbite Caves",
@@ -319,7 +319,7 @@ export const plants = {
 
   "Red Stinger": {
     "precoEmSol": 125,
-    "alcance": "Straight",
+    "alcance": "Full Line",
     "recharge": 5,
     "familiaMenta": "Appease-mint",
     "mundo": "Lost City",
@@ -339,7 +339,7 @@ export const plants = {
   },
   "Endurian": {
     "precoEmSol": 100,
-    "alcance": "Touch",
+    "alcance": "1x1",
     "recharge": 15,
     "familiaMenta": "Reinforce-mint",
     "mundo": "Lost City",
@@ -349,7 +349,7 @@ export const plants = {
   },
   "Stallia": {
     "precoEmSol": 0,
-    "alcance": "Touch",
+    "alcance": "1x1",
     "recharge": 20,
     "familiaMenta": "Contain-mint",
     "mundo": "Lost City",
@@ -359,7 +359,7 @@ export const plants = {
   },
   "Gold Leaf": {
     "precoEmSol": 80,
-    "alcance": null,
+    "alcance": "No Range",
     "recharge": 50,
     "familiaMenta": "Enlighten-mint",
     "mundo": "Lost City",
@@ -391,7 +391,7 @@ export const plants = {
   },
   "Citron": {
     "precoEmSol": 350,
-    "alcance": "Straight",
+    "alcance": "Full Line",
     "recharge": 5,
     "familiaMenta": "Fila-mint",
     "mundo": "Far Future",
@@ -401,7 +401,7 @@ export const plants = {
   },
   "E.M.Peach": {
     "precoEmSol": 25,
-    "alcance": "Radius 200",
+    "alcance": "3x3",
     "recharge": 25,
     "familiaMenta": "Fila-mint",
     "mundo": "Far Future",
@@ -411,7 +411,7 @@ export const plants = {
   },
   "Infi-nut": {
     "precoEmSol": 75,
-    "alcance": null,
+    "alcance": "No Range",
     "recharge": 15,
     "familiaMenta": "Reinforce-mint",
     "mundo": "Far Future",
@@ -421,7 +421,7 @@ export const plants = {
   },
   "Magnifying Grass": {
     "precoEmSol": 50,
-    "alcance": "Tap to Use",
+    "alcance": "Full Line",
     "recharge": 5,
     "familiaMenta": "Fila-mint",
     "mundo": "Far Future",
@@ -431,7 +431,7 @@ export const plants = {
   },
   "Tile Turnip": {
     "precoEmSol": 0,
-    "alcance": null,
+    "alcance": "No Range",
     "recharge": 10,
     "familiaMenta": null,
     "mundo": "Far Future",
@@ -443,7 +443,7 @@ export const plants = {
 
   "Sun-shroom": {
     "precoEmSol": 25,
-    "alcance": null,
+    "alcance": "No Range",
     "recharge": 5,
     "familiaMenta": "Enlighten-mint",
     "mundo": "Dark Ages",
@@ -453,7 +453,7 @@ export const plants = {
   },
   "Puff-shroom": {
     "precoEmSol": 0,
-    "alcance": "3 Tiles",
+    "alcance": "Medium",
     "recharge": 5,
     "familiaMenta": "Ail-mint",
     "mundo": "Dark Ages",
@@ -463,7 +463,7 @@ export const plants = {
   },
   "Fume-shroom": {
     "precoEmSol": 125,
-    "alcance": "1x4",
+    "alcance": "Medium",
     "recharge": 5,
     "familiaMenta": "Ail-mint",
     "mundo": "Dark Ages",
@@ -473,7 +473,7 @@ export const plants = {
   },
   "Sun Bean": {
     "precoEmSol": 50,
-    "alcance": "Single, On Contact",
+    "alcance": "1x1",
     "recharge": 20,
     "familiaMenta": "Enlighten-mint",
     "mundo": "Dark Ages",
@@ -483,7 +483,7 @@ export const plants = {
   },
   "Magnet-shroom": {
     "precoEmSol": 100,
-    "alcance": "Multi-Lane",
+    "alcance": "Full Board",
     "recharge": 15,
     "familiaMenta": "Contain-mint",
     "mundo": "Dark Ages",
@@ -496,7 +496,7 @@ export const plants = {
     "precoEmSol": 150,
     "alcance": "3x3",
     "recharge": 5,
-    "familiaMenta": "Fila-mint",
+    "familiaMenta": "Enforce-mint",
     "mundo": "Neon Mixtape Tour",
     "dano": 15,
     "imagem": "Plants/phat_beet/Phat_Beet_Newer_Seed_Packet.webp",
@@ -544,7 +544,7 @@ export const plants = {
   },
   "Intensive Carrot": {
     "precoEmSol": 100,
-    "alcance": "Single, Instant",
+    "alcance": "1x1",
     "recharge": 20,
     "familiaMenta": "Enchant-mint",
     "mundo": "Neon Mixtape Tour",
@@ -555,7 +555,7 @@ export const plants = {
 
   "Primal Peashooter": {
     "precoEmSol": 175,
-    "alcance": "Straight",
+    "alcance": "Full Line",
     "recharge": 5,
     "familiaMenta": "Appease-mint",
     "mundo": "Jurassic Marsh",
@@ -565,7 +565,7 @@ export const plants = {
   },
   "Primal Wall-nut": {
     "precoEmSol": 75,
-    "alcance": null,
+    "alcance": "No Range",
     "recharge": 5,
     "familiaMenta": "Reinforce-mint",
     "mundo": "Jurassic Marsh",
@@ -575,7 +575,7 @@ export const plants = {
   },
   "Perfume-shroom": {
     "precoEmSol": 150,
-    "alcance": "Lane",
+    "alcance": "Full Line",
     "recharge": 30,
     "familiaMenta": "Ail-mint",
     "mundo": "Jurassic Marsh",
@@ -585,7 +585,7 @@ export const plants = {
   },
   "Primal Sunflower": {
     "precoEmSol": 75,
-    "alcance": null,
+    "alcance": "No Range",
     "recharge": 5,
     "familiaMenta": "Enlighten-mint",
     "mundo": "Jurassic Marsh",
@@ -606,7 +606,7 @@ export const plants = {
 
   "Lily Pad": {
     "precoEmSol": 25,
-    "alcance": null,
+    "alcance": "No Range",
     "recharge": 5,
     "familiaMenta": "Contain-mint",
     "mundo": "Big Wave Beach",
@@ -616,7 +616,7 @@ export const plants = {
   },
   "Tangle Kelp": {
     "precoEmSol": 25,
-    "alcance": "Touch",
+    "alcance": "1x1",
     "recharge": 20,
     "familiaMenta": "Enforce-mint",
     "mundo": "Big Wave Beach",
@@ -636,7 +636,7 @@ export const plants = {
   },
   "Guacodile": {
     "precoEmSol": 125,
-    "alcance": "Straight",
+    "alcance": "Full Line",
     "recharge": 5,
     "familiaMenta": "Enforce-mint",
     "mundo": "Big Wave Beach",
@@ -657,7 +657,7 @@ export const plants = {
   
   "Moonflower": {
     "precoEmSol": 50,
-    "alcance": null,
+    "alcance": "No Range",
     "recharge": 10,
     "familiaMenta": "Conceal-mint",
     "mundo": "Modern Day",
@@ -667,7 +667,7 @@ export const plants = {
   },
   "Nightshade": {
     "precoEmSol": 75,
-    "alcance": "Straight",
+    "alcance": "Full Line",
     "recharge": 5,
     "familiaMenta": "Conceal-mint",
     "mundo": "Modern Day",
@@ -677,7 +677,7 @@ export const plants = {
   },
   "Shadow-shroom": {
     "precoEmSol": 50,
-    "alcance": "Touch",
+    "alcance": "1x1",
     "recharge": 10,
     "familiaMenta": "Conceal-mint",
     "mundo": "Modern Day",
@@ -697,7 +697,7 @@ export const plants = {
   },
   "Grimrose": {
     "precoEmSol": 75,
-    "alcance": "Lane",
+    "alcance": "Full Line",
     "recharge": 20,
     "familiaMenta": "Conceal-mint",
     "mundo": "Modern Day",

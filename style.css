@@ -482,6 +482,38 @@ body::before {
     border: 1px solid red;
 }
 
+.stat-cell.is-miss.arrow-up,
+.stat-cell.is-miss.arrow-down {
+    position: relative;
+}
+
+.stat-cell.is-miss.arrow-up::after {
+    content: "";
+    background-image: url("svgs/UpArrow.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 60%;
+    opacity: 0.2;
+
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+
+.stat-cell.is-miss.arrow-down::after {
+    content: "";
+    background-image: url("svgs/DownArrow.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 60%;
+    opacity: 0.2;
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+
 .plant-chip {
     display: flex;
     align-items: center;
@@ -530,22 +562,8 @@ body::before {
     color: rgba(255, 246, 217, 0.74);
 }
 
-.stat-cell.arrow-up .cell-value::after,
-.stat-cell.arrow-down .cell-value::after {
-    content: "";
-    width: 18px;
-    height: 18px;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: contain;
-}
-
-.stat-cell.arrow-up .cell-value::after {
-    background-image: url("UpArrow.svg");
-}
-
-.stat-cell.arrow-down .cell-value::after {
-    background-image: url("DownArrow.svg");
+.stat-cell.is-miss .cell-value {
+    margin-top: 26px;
 }
 
 .world-cell {
