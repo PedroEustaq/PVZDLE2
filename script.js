@@ -10,7 +10,7 @@ const languageMenu = document.getElementById("languageMenu");
 const currentLanguageIcon = document.getElementById("currentLanguageIcon");
 const guessButton = document.getElementById("guessButton");
 const guessForm = document.getElementById("guessForm");
-const guessHeaderCells = document.querySelectorAll(".guess-header .guess-cell");
+const guessHeaderCells = document.querySelectorAll(".guess-header [data-header-index]");
 const languageOptions = document.querySelectorAll(".language-option");
 const nomesDasPlantas = Object.keys(plants);
 const plantaSecreta = nomesDasPlantas[Math.floor(Math.random() * nomesDasPlantas.length)];
@@ -405,7 +405,9 @@ function applyLanguage(languageKey) {
 
     document.documentElement.lang = languageConfig.htmlLang;
     plantInput.placeholder = languageConfig.placeholder;
-    guessButton.textContent = languageConfig.button;
+    if (guessButton) {
+        guessButton.textContent = languageConfig.button;
+    }
     currentLanguageIcon.src = languageConfig.flag;
     currentLanguageIcon.alt = languageConfig.label;
 
