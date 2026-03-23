@@ -176,7 +176,6 @@ body::before {
 
 .MudarIdioma {
     position: relative;
-    align-self: flex-end;
     z-index: 30;
 }
 
@@ -567,6 +566,15 @@ body::before {
     color: rgba(255, 246, 217, 0.82);
 }
 
+.headerMaisACima {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+}
+.headerMaisACima > img {
+    height: 150px;
+}
 .name-cell {
 
     display: flex;
@@ -598,7 +606,7 @@ body::before {
 
 
 .guess-header {
-    background: #A97040;
+    background: #763F23;
     display: flex;
     flex-flow: row nowrap;
     width: 100%;
@@ -699,7 +707,7 @@ body::before {
     font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 0.04em;
-    color: rgba(255, 246, 217, 0.74);
+    color: #F5F5DB;
 }
 
 .world-cell {

@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Test your Plants vs. Zombies 2 knowledge in PVZdle, a daily guessing game where you identify the secret plant using clues like sun cost, range, recharge, family, world, and damage.">
     <title>PVZdle</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -11,9 +12,11 @@
 <body>
     <main class="app-shell">
         <section class="game-panel">
-
+            <div class="headerMaisACima">
+                <img src="pvzdle2.png" alt="">
             <div class="MudarIdioma">
-                <button id="languageToggle" class="language-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Mudar idioma">
+                <button id="languageToggle" class="language-toggle" type="button" aria-haspopup="true"
+                    aria-expanded="false" aria-label="Mudar idioma">
                     <img id="currentLanguageIcon" src="svgsBandeiras/twemoji_flag-united-states.svg" alt="English">
                 </button>
                 <div id="languageMenu" class="language-menu" role="menu" aria-label="Idiomas">
@@ -47,6 +50,8 @@
                     </button>
                 </div>
             </div>
+            </div>
+            
 
             <section class="search-card">
                 <form id="guessForm" class="search-form" autocomplete="off">
@@ -55,7 +60,7 @@
                         <div id="suggestions" class="suggestions"></div>
                     </div>
 
-                   
+
                 </form>
             </section>
 
@@ -74,7 +79,7 @@
                 </div>
 
                 <div id="guessRows">
-                    
+
                 </div>
             </section>
         </section>
