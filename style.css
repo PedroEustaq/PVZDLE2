@@ -307,6 +307,13 @@ body::before {
     max-height: 220px;
     object-fit: contain;
     transition: filter 0.35s ease;
+    -webkit-user-drag: none;
+    user-select: none;
+}
+
+.plantfood-image.is-hidden {
+    opacity: 0;
+    filter: blur(32px) grayscale(1) saturate(0) brightness(0.2);
 }
 .search-form {
     width: 100%;

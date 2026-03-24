@@ -404,10 +404,24 @@ function pickSecretPlant() {
     const randomIndex = Math.floor(Math.random() * plantfoodCandidates.length);
     const secretEntry = plantfoodCandidates[randomIndex];
     secretPlantName = secretEntry.name;
+    plantfoodImage.classList.add("is-hidden");
+    updatePlantfoodImageReveal();
     plantfoodImage.src = secretEntry.plantfoodPath;
     plantfoodImage.alt = "Hidden plant food";
-    updatePlantfoodImageReveal();
 }
+
+plantfoodImage.addEventListener("load", () => {
+    updatePlantfoodImageReveal();
+    plantfoodImage.classList.remove("is-hidden");
+});
+
+plantfoodImage.addEventListener("dragstart", (event) => {
+    event.preventDefault();
+});
+
+plantfoodImage.addEventListener("contextmenu", (event) => {
+    event.preventDefault();
+});
 
 plantInput.addEventListener("input", () => {
     filterPlants(plantInput.value);
