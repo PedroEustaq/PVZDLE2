@@ -54,10 +54,14 @@
                 </div>
             </div>
 
-            <section class="search-card">
-                <h1>From wich plant is this plant food?</h1>
-                <img src="Plants/a.k.e.e/AKEEPF.webp" alt="">
-
+            <section class="search-card plantfood-card">
+                <div class="plantfood-hero-copy">
+                    <h1 id="plantfoodTitle">From which plant is this plant food?</h1>
+                    <p id="plantfoodSubtitle" class="plantfood-subtitle">Each guess reveals more of the image.</p>
+                </div>
+                <div class="plantfood-hero-media">
+                    <img id="plantfoodImage" class="plantfood-image" src="" alt="">
+                </div>
             </section>
 
             <section class="search-card">
@@ -76,7 +80,11 @@
 
 
             <section class="table-card">
-
+                <div class="guess-header guess-header--compact">
+                    <div class="guess-cell guess-cell-name" id="plantfoodHeaderIcon">Plant</div>
+                    <div class="guess-cell guess-cell-namewide" id="plantfoodHeaderName">Name</div>
+                </div>
+                <div id="guessRows"></div>
             </section>
         </section>
     </main>

@@ -266,6 +266,48 @@ body::before {
     z-index: 10;
      background-color: #6EB500;
 }
+
+.plantfood-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 22px 24px;
+    position: static;
+}
+
+.plantfood-hero-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 28rem;
+}
+
+.plantfood-hero-copy h1 {
+    margin: 0;
+    font-size: 2rem;
+    line-height: 0.95;
+}
+
+.plantfood-subtitle {
+    margin: 0;
+    font-size: 0.98rem;
+    color: #f5f5db;
+}
+
+.plantfood-hero-media {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+}
+
+.plantfood-image {
+    width: min(100%, 260px);
+    max-height: 220px;
+    object-fit: contain;
+    transition: filter 0.35s ease;
+}
 .search-form {
     width: 100%;
     padding: 20px 20px 0px 20px;
@@ -510,6 +552,11 @@ body::before {
     align-items: center;
     justify-content: space-between;
 }
+#plantfoodImage {
+    -webkit-user-drag: none;
+    user-select: none;
+    pointer-events: none;
+}
 .guess-row > div {
     height: 65px;
     width: 65px;
@@ -603,6 +650,38 @@ body::before {
     height: 70px;
 }
 
+.guess-header--compact .guess-cell {
+    height: 52px;
+}
+
+.guess-row--plantfood {
+    gap: 10px;
+    justify-content: flex-start;
+    padding: 10px;
+    height: auto;
+}
+
+.guess-row--plantfood > div {
+    height: 70px;
+}
+
+.plantfood-name-cell {
+    width: calc(100% - 80px) !important;
+    min-width: 0;
+    justify-content: flex-start;
+    padding: 0 18px;
+    text-align: left;
+}
+
+.plantfood-name {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--text-main);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
 
 
 .guess-header {
@@ -618,6 +697,12 @@ body::before {
     justify-content: center;
 }
 
+.guess-cell-namewide {
+    flex: 1.8;
+    justify-content: flex-start;
+    padding-left: 18px;
+}
+
 
 
 
@@ -629,6 +714,7 @@ body::before {
 }
 
 
+.name-cell.is-miss,
 .stat-cell.is-miss {
     border: 1px solid red;
     background-color: rgb(110, 0, 0);
@@ -790,5 +876,18 @@ body::before {
         align-self: stretch;
         display: flex;
         justify-content: flex-end;
+    }
+
+    .plantfood-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .plantfood-hero-media {
+        width: 100%;
+    }
+
+    .plantfood-image {
+        width: min(100%, 220px);
     }
 }
