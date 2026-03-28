@@ -339,20 +339,19 @@ body::before {
     width: 150px;
     background-color: #3c2a00;
     height: 150px;
-
-        box-sizing: border-box;
+    box-sizing: border-box;
+    position: relative;
     overflow: hidden;
-
-        min-width: 200px;
+    min-width: 200px;
     max-width: 200px;
     min-height: 200px;
     max-height: 200px;
     box-sizing: border-box;
-
     display: flex;
     flex-flow: column nowrap;
     align-items: center;
     justify-content: center;
+    border-radius: 18px;
 }
 .search-form {
     width: 100%;
@@ -602,7 +601,20 @@ body::before {
     -webkit-user-drag: none;
     user-select: none;
     pointer-events: none;
-    width: 110%;
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    width: 100%;
+    max-width: 180px;
+    max-height: 180px;
+    object-fit: contain;
+    transition: transform 0.28s ease, filter 0.28s ease, opacity 0.28s ease;
+    transform-origin: center;
+    transform: scale(3.5);
+}
+
+#plantfoodImage.is-hidden {
+    opacity: 0;
 }
 .guess-row > div {
     height: 65px;
