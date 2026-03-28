@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Test your Plants vs. Zombies 2 knowledge in PVZdle, a daily guessing game where you identify the secret plant using clues like sun cost, range, recharge, family, world, and damage.">
+    <title>PVZdle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="app-shell">
+        <section class="game-panel">
+            <div class="headerMaisACima">
+                <img src="pvzdle22.png" alt="" fetchpriority=high>
+                <div class="MudarIdioma">
+                    <button id="languageToggle" class="language-toggle" type="button" aria-haspopup="true"
+                        aria-expanded="false" aria-label="Mudar idioma">
+                        <img id="currentLanguageIcon" src="svgsBandeiras/twemoji_flag-united-states.svg" alt="English">
+                    </button>
+                    <div id="languageMenu" class="language-menu" role="menu" aria-label="Idiomas">
+                        <button class="language-option is-active" type="button" data-language="english" role="menuitem">
+                            <img src="svgsBandeiras/twemoji_flag-united-states.svg" alt="English">
+                            <span>English</span>
+                        </button>
+                        <button class="language-option" type="button" data-language="brazilian_portuguese"
+                            role="menuitem">
+                            <img src="svgsBandeiras/twemoji_flag-brazil.svg" alt="Português do Brasil">
+                            <span>Português</span>
+                        </button>
+                        <button class="language-option" type="button" data-language="spanish" role="menuitem">
+                            <img src="svgsBandeiras/twemoji_flag-spain.svg" alt="Español">
+                            <span>Español</span>
+                        </button>
+                        <button class="language-option" type="button" data-language="french" role="menuitem">
+                            <img src="svgsBandeiras/twemoji_flag-france.svg" alt="Français">
+                            <span>Français</span>
+                        </button>
+                        <button class="language-option" type="button" data-language="german" role="menuitem">
+                            <img src="svgsBandeiras/twemoji_flag-germany.svg" alt="Deutsch">
+                            <span>Deutsch</span>
+                        </button>
+                        <button class="language-option" type="button" data-language="italian" role="menuitem">
+                            <img src="svgsBandeiras/twemoji_flag-italy.svg" alt="Italiano">
+                            <span>Italiano</span>
+                        </button>
+                        <button class="language-option" type="button" data-language="japanese" role="menuitem">
+                            <img src="svgsBandeiras/twemoji_flag-japan.svg" alt="日本語">
+                            <span>日本語</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <section class="search-card plantfood-card">
+                <div class="plantfood-hero-copy">
+                    <h1 id="plantfoodTitle">From which plant is this plant food?</h1>
+                    <p id="plantfoodSubtitle" class="plantfood-subtitle">Each guess reveals more of the image.</p>
+                </div>
+                <div class="plantfood-hero-media">
+                    <img id="plantfoodImage" class="plantfood-image is-hidden" src="" alt="" draggable="false">
+                </div>
+            </section>
+
+            <section class="search-card">
+                <form id="guessForm" class="search-form" autocomplete="off">
+                    <div class="input-stack">
+                        <input id="plantInput" type="text" placeholder="Ex: Peashooter">
+                        <div id="suggestions" class="suggestions"></div>
+                    </div>
+
+
+                </form>
+            </section>
+
+
+
+
+
+            <section class="table-card">
+                <div class="guess-header guess-header--compact">
+                    <div class="guess-cell guess-cell-name" id="plantfoodHeaderIcon">Plant</div>
+                    <div class="guess-cell guess-cell-namewide" id="plantfoodHeaderName">Name</div>
+                </div>
+                <div id="guessRows"></div>
+            </section>
+        </section>
+    </main>
+    <script type="module" src="guess.js"></script>
+
+</body>
+
+</html>
