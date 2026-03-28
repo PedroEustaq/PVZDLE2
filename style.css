@@ -271,7 +271,7 @@ body::before {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
+    gap: 0px;
     padding: 22px 24px;
     position: static;
 }
@@ -296,24 +296,63 @@ body::before {
 }
 
 .plantfood-hero-media {
+    width: 50%;
+}
+
+.plant-shadow-frame {
+    position: relative;
+    width: 280px;
+    min-width: 280px;
+    max-width: 280px;
+    height: 220px;
+    min-height: 220px;
+    max-height: 220px;
+    flex: 0 0 280px;
+    overflow: hidden;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 224, 135, 0.24);
+    background:
+        radial-gradient(circle at 50% 50%, rgba(255, 238, 174, 0.16), transparent 58%),
+        linear-gradient(180deg, rgba(90, 52, 16, 0.9), rgba(40, 23, 6, 0.96));
+    box-shadow: inset 0 0 0 1px rgba(255, 242, 194, 0.05), var(--shadow-md);
+}
+
+.plant-shadow-sprite {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 280px;
+    height: 220px;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    background-position: center;
+    transform: translate(-50%, -50%);
+    transition: width 0.35s ease, height 0.35s ease, left 0.35s ease, top 0.35s ease;
+}
+
+.plant-shadow-frame.is-hidden {
+    opacity: 0;
+    transform: scale(0.92);
+}
+
+.shadowplant {
+    width: 150px;
+    background-color: #3c2a00;
+    height: 150px;
+
+        box-sizing: border-box;
+    overflow: hidden;
+
+        min-width: 200px;
+    max-width: 200px;
+    min-height: 200px;
+    max-height: 200px;
+    box-sizing: border-box;
+
     display: flex;
+    flex-flow: column nowrap;
     align-items: center;
     justify-content: center;
-    min-width: 0;
-}
-
-.plantfood-image {
-    width: min(100%, 260px);
-    max-height: 220px;
-    object-fit: contain;
-    transition: filter 0.35s ease;
-    -webkit-user-drag: none;
-    user-select: none;
-}
-
-.plantfood-image.is-hidden {
-    opacity: 0;
-    filter: blur(32px) grayscale(1) saturate(0) brightness(0.2);
 }
 .search-form {
     width: 100%;
@@ -563,6 +602,7 @@ body::before {
     -webkit-user-drag: none;
     user-select: none;
     pointer-events: none;
+    width: 110%;
 }
 .guess-row > div {
     height: 65px;
@@ -894,7 +934,18 @@ body::before {
         width: 100%;
     }
 
-    .plantfood-image {
-        width: min(100%, 220px);
+    .plant-shadow-frame {
+        width: 240px;
+        min-width: 240px;
+        max-width: 240px;
+        height: 190px;
+        min-height: 190px;
+        max-height: 190px;
+        flex-basis: 240px;
+    }
+
+    .plant-shadow-sprite {
+        width: 240px;
+        height: 190px;
     }
 }
